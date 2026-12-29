@@ -449,7 +449,13 @@ a:hover .ch span,a:focus-visible .ch span{transform:translateY(-100%)}
 <style>
 @media(max-width:345px){.nav .free{display:none}}
 /* встроенные браузеры красят зону под страницей её фоном: в контактах он тёмный и совпадает с низом снимка */
-.fix.deep,.fix.deep body{background:#061012!important}
+.fix.deep{--under:#061012}.fix.dusk{--under:#0e1116}
+.fix,.fix body{background:var(--under,var(--paper))}
+/* низ тёмных экранов доходит до сплошного цвета, поэтому стыка с зоной под панелями не видно */
+.fix .stage::after,.fix .dive::after{content:"";position:absolute;left:0;right:0;bottom:0;height:calc(var(--g0) + 76px);pointer-events:none;background:linear-gradient(0deg,#0e1116 calc(var(--g0) + 2px),rgba(14,17,22,.72) calc(var(--g0) + 26px),rgba(14,17,22,0))}
+.fix .dive::after{z-index:1}
+.fix .intro{z-index:2}
+.fix .scene::before{content:"";position:absolute;z-index:1;left:0;right:0;bottom:0;height:calc(var(--g0) + 76px);pointer-events:none;background:linear-gradient(0deg,#061012 calc(var(--g0) + 2px),rgba(6,16,18,.72) calc(var(--g0) + 26px),rgba(6,16,18,0))}
 @media (max-width:560px),(max-width:1100px) and (orientation:portrait){
 .fix .scene::after{background:linear-gradient(180deg,rgba(6,16,18,.6),transparent 40%),linear-gradient(0deg,#061012 calc(var(--g0) + 3px),rgba(6,16,18,.94) calc(var(--g0) + 9%),rgba(6,16,18,.55) calc(var(--g0) + 32%),transparent calc(var(--g0) + 50%))}
 .fix .cast{-webkit-mask:linear-gradient(0deg,transparent calc(var(--g0) + 4px),#000 calc(var(--g0) + 24%));mask:linear-gradient(0deg,transparent calc(var(--g0) + 4px),#000 calc(var(--g0) + 24%))}
@@ -523,7 +529,7 @@ if(!calm){
     st.setProperty('--cw',cw+'px');return{z,t,b:0,l,r:w-l-rw,x:w-pad-cw-l*z,y:(h-ch)/2+h*.03-t*z}};
   const fit=()=>{const k=card.k,z=1+(to0.z-1)*k,s=$('stage').style;
     s.transform=k?`translate(${to0.x*k}px,${to0.y*k}px) scale(${z})`:'none';
-    s.clipPath=k?`inset(${to0.t*k}px ${to0.r*k}px ${to0.b*k}px ${to0.l*k}px round ${Math.min(1,k*3)*30/z}px)`:'none'};
+    s.clipPath=k?`inset(${to0.t*k}px ${to0.r*k}px ${to0.b*k}px ${to0.l*k}px round ${Math.min(1,k*3)*30/z}px)`:'none';window.cardLow=to0.y*k+($('stage').clientHeight-to0.b*k)*z;window.floorCheck?.()};
   const measure=()=>{to0=aim();fit()};measure();addEventListener('resize',measure);addEventListener('load',measure);
   const long=$('long');long.replaceChildren(...long.textContent.split(' ').flatMap(w=>{const e=document.createElement('span');e.textContent=w;return[e,' ']}));
   gsap.set('#long span',{opacity:.2});
@@ -556,7 +562,7 @@ if(!calm){
      const wid=t=>c.measureText(t).width;cv.xs=rows.map(r=>two?(W-wid(r)-fs*.06)/2:tx);
      // цель полёта: левая ножка буквы «м»; на телефоне левая ножка «н», она почти по центру, и слово не уезжает в угол
      const pre=two?0:c.measureText('Обо ').width;ox=tx+pre+fs*.145;oy=top+(two?lh:0)-fs*.26;if(two)ox=cv.xs[1]+wid('м')+fs*.15;draw()};
-   const draw=()=>{const k=fly.k;cv.style.visibility=k>=1?'hidden':'visible';if(k>=1)return;
+   const draw=()=>{const k=fly.k;{const v=k>=1?'hidden':'visible';if(cv.style.visibility!==v){cv.style.visibility=v;window.floorCheck?.()}}if(k>=1)return;
      const z=Math.exp(Math.log(phone.matches?64:46)*k),gx=ox+(W/2-ox)*Math.min(1,k*1.5),gy=oy+(H/2-oy)*Math.min(1,k*1.5);
      c.globalCompositeOperation='source-over';c.fillStyle=getComputedStyle(document.documentElement).getPropertyValue('--paper');c.fillRect(0,0,W,H);
      c.save();c.globalCompositeOperation='destination-out';c.translate(gx,gy);c.scale(z,z);c.translate(-ox,-oy);c.fillStyle='#000';cv.rows.forEach((r,i)=>c.fillText(r,cv.xs[i],top+i*cv.lh));c.restore()};
@@ -813,7 +819,11 @@ document.querySelectorAll('.night').forEach(b=>b.addEventListener('click',()=>{
    $('num').textContent=100;document.documentElement.style.overflow='';
    const c={r:150};gsap.to(c,{r:0,duration:1.15,ease:'expo.inOut',delay:.12,onUpdate:()=>{box.style.clipPath=`circle(${c.r}% at ${p.x}px ${p.y}px)`},onComplete:()=>box.remove()});setTimeout(()=>enterHero(),520);setTimeout(enterText,700)};
   step()}}
-let last=0;{const deep=()=>document.documentElement.classList.toggle('deep',$('contact').getBoundingClientRect().top<innerHeight*.5);addEventListener('scroll',deep,{passive:true});deep()}
+let last=0;
+// Safari и Telegram красят место под своими панелями в фон страницы: держим его в цвет того, что сейчас внизу экрана
+{const C=document.documentElement.classList,floor=()=>{if($('load'))return;const h=innerHeight,c=$('contact').getBoundingClientRect(),a=$('about').getBoundingClientRect(),deep=c.top<h-2,
+   dusk=!deep&&((c.top>h&&a.top>h&&$('top').getBoundingClientRect().bottom>h&&(window.cardLow??1e4)>=h-1)||(a.top<=0&&a.bottom>h+2&&(calm||$('mask').style.visibility==='hidden')));C.toggle('deep',deep);C.toggle('dusk',dusk)};
+ window.floorCheck=floor;addEventListener('scroll',floor,{passive:true});const w=setInterval(()=>{if(!$('load')){clearInterval(w);floor()}},120)}
 addEventListener('scroll',()=>{const y=scrollY;if(Math.abs(y-last)>6){const far=y>$('stage').offsetHeight*.4;$('nav').classList.toggle('away',far);$('fold').classList.toggle('on',far);$('rise').classList.toggle('on',!window.riding&&$('about').getBoundingClientRect().top<innerHeight*.55);last=y}},{passive:true});
 if(!calm)waterFx({stage:$('stage'),canvas:$('water'),plate:$('plate')});
 addEventListener('load',()=>{p=place();ScrollTrigger.refresh()});
