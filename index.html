@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1b1c1f">
+<title>Создание сайтов под ключ: Мирзохид, веб-разработчик</title>
+<link rel="icon" type="image/svg+xml" href="img/icon.svg">
+<link rel="alternate icon" type="image/png" sizes="96x96" href="img/icon-96.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<meta name="description" content="Делаю лендинги, сайты компаний, интернет-магазины и сайты на WordPress. Более 4 лет опыта, берусь за проекты из России и других стран. Kasper Developer.">
+<link rel="canonical" href="https://kasper-developer.ru/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Kasper Developer">
+<meta property="og:url" content="https://kasper-developer.ru/">
+<meta property="og:title" content="Мирзохид, создание сайтов">
+<meta property="og:description" content="Лендинги, сайты компаний, интернет-магазины и WordPress. Смотрите работы и пишите в Telegram.">
+<meta property="og:image" content="https://kasper-developer.ru/img/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Мирзохид, веб-разработчик, на фоне водопада">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://kasper-developer.ru/#site","url":"https://kasper-developer.ru/","name":"Kasper Developer","alternateName":"Мирзохид, веб-разработчик","inLanguage":"ru","publisher":{"@id":"https://kasper-developer.ru/#me"}},{"@type":"ProfilePage","@id":"https://kasper-developer.ru/#page","url":"https://kasper-developer.ru/","name":"Создание сайтов под ключ: Мирзохид, веб-разработчик","description":"Делаю лендинги, сайты компаний, интернет-магазины и сайты на WordPress. Более 4 лет опыта, берусь за проекты из России и других стран. Kasper Developer.","inLanguage":"ru","isPartOf":{"@id":"https://kasper-developer.ru/#site"},"mainEntity":{"@id":"https://kasper-developer.ru/#me"},"primaryImageOfPage":"https://kasper-developer.ru/img/og.jpg"},{"@type":"Person","@id":"https://kasper-developer.ru/#me","name":"Мирзохид","alternateName":["Kasper Developer","Mirzohid"],"jobTitle":"Веб-разработчик","url":"https://kasper-developer.ru/","image":"https://kasper-developer.ru/img/og.jpg","address":{"@type":"PostalAddress","addressCountry":"UZ"},"sameAs":["https://t.me/Ya_Kasper"],"knowsAbout":["Создание сайтов","React","Next.js","TypeScript","JavaScript","Tailwind CSS","HTML5","CSS3","SCSS","WordPress","Git","Gulp"],"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Лендинги","description":"Одна страница под одну задачу: собрать заявки на услугу или продукт.","provider":{"@id":"https://kasper-developer.ru/#me"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Многостраничные сайты","description":"О компании, услуги, блог, контакты. Понятная структура и навигация.","provider":{"@id":"https://kasper-developer.ru/#me"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Интернет-магазины","description":"Каталог, корзина, выбор оплаты и доставки. Заказ без звонка.","provider":{"@id":"https://kasper-developer.ru/#me"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Сайты на WordPress","description":"Сами правите тексты, фото и цены. Могу вести сайт после запуска.","provider":{"@id":"https://kasper-developer.ru/#me"}}}]},{"@type":"ItemList","name":"Работы","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"CreativeWork","name":"Потолки Стиля","description":"Монтаж подвесных потолков в Москве и области","creator":{"@id":"https://kasper-developer.ru/#me"},"url":"https://potolki-style.ru/"}},{"@type":"ListItem","position":2,"item":{"@type":"CreativeWork","name":"Coswick","description":"Интернет-магазин паркета с каталогом и корзиной","creator":{"@id":"https://kasper-developer.ru/#me"},"url":"https://parketcoswick.ru"}},{"@type":"ListItem","position":3,"item":{"@type":"CreativeWork","name":"TeamMarket","description":"Маркетплейс: одежда, электроника, товары для дома","creator":{"@id":"https://kasper-developer.ru/#me"}}},{"@type":"ListItem","position":4,"item":{"@type":"CreativeWork","name":"FusionFX","description":"Вёрстка сайта для трейдинга на английском","creator":{"@id":"https://kasper-developer.ru/#me"},"url":"https://kasper-web.ru/fusionfx/index.html"}},{"@type":"ListItem","position":5,"item":{"@type":"CreativeWork","name":"Becare","description":"Магазин приборов для ухода за кожей","creator":{"@id":"https://kasper-developer.ru/#me"},"url":"https://becare.store"}}]}]}</script>
+<style>
+@font-face{font-family:Geologica;src:url(fonts/geologica-cyrillic-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Geologica;src:url(fonts/geologica-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
+/* Идея: оранжевый круг со старого сайта становится главным героем. Свет, фото, одна гарнитура. */
+:root{color-scheme:light;--paper:#fff;--mist:#f1f1f3;--ink:#141414;--soft:#6a6a6a;--line:#e3e3e3;--black:#141414;--pad:max(clamp(16px,3vw,48px),env(safe-area-inset-left),env(safe-area-inset-right))}
+[data-theme=night]{color-scheme:dark;--paper:#111216;--ink:#f4f2ee;--soft:#a5a5ab;--line:#2c2d33}
+*{box-sizing:border-box;min-width:0}
+html.lenis{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 Geologica,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+*{-webkit-tap-highlight-color:transparent}
+@media(hover:none){:is(.btn,.ask,.rise,.bar button,.bk,.pill .cap):active{scale:.965;transition:scale .12s}}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}img{display:block}a{color:inherit}
+h2{font-weight:800;font-size:clamp(40px,7.4vw,124px);line-height:.98;letter-spacing:-.045em;text-wrap:balance}
+:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:8px}
+.btn{display:inline-flex;align-items:center;min-height:56px;padding:0 30px;border-radius:99px;background:var(--ink);color:var(--paper);box-shadow:inset 0 0 0 1.5px var(--ink);font-weight:500;text-decoration:none;transition:background .25s,color .25s}
+.btn:focus-visible{outline-offset:4px}
+.btn:hover{background:transparent;color:var(--ink)}
+.intro .btn{background:#fff;color:#141414;box-shadow:inset 0 0 0 1.5px #fff}
+.intro .btn:hover{background:rgba(10,14,16,.25);color:#fff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.load{position:fixed;inset:0;z-index:50;background:var(--paper);color:var(--ink);display:grid;place-items:center;clip-path:circle(150% at 74% 40%)}
+.load b{position:absolute;left:var(--pad);bottom:3vh;font-weight:800;font-size:clamp(90px,17vw,260px);line-height:.85;letter-spacing:-.06em;font-variant-numeric:tabular-nums}
+.load span{position:absolute;right:var(--pad);bottom:5vh;font-weight:500}
+.load i{width:min(19vw,170px);aspect-ratio:1;background:var(--ink);animation:blob 3.2s ease-in-out infinite}
+@keyframes blob{0%,100%{border-radius:58% 42% 45% 55%/52% 56% 44% 48%;rotate:0deg}33%{border-radius:42% 58% 60% 40%/46% 42% 58% 54%;scale:1.08}66%{border-radius:52% 48% 38% 62%/60% 48% 52% 40%;rotate:90deg;scale:.94}}
+.fold{position:fixed;z-index:30;right:var(--pad);top:20px;transform:translateY(-140%);visibility:hidden;transition:transform .5s cubic-bezier(.2,.9,.2,1),visibility .5s}
+.fold.on{transform:none;visibility:visible}
+.bar{position:relative;z-index:2;display:flex;justify-content:flex-end;gap:8px}
+.bar button{width:50px;height:50px;padding:0;border:0;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--ink);background:var(--pane);box-shadow:var(--rim),0 8px 26px -12px rgba(20,24,30,.35);backdrop-filter:blur(18px) saturate(1.3);-webkit-backdrop-filter:blur(18px) saturate(1.3);transition:background .25s,color .25s,box-shadow .3s}
+.fold{--pane:color-mix(in srgb,var(--paper) 76%,transparent);--rim:inset 0 0 0 1px color-mix(in srgb,var(--ink) 13%,transparent)}
+@media(hover:hover){.bar button:hover{background:var(--ink);color:var(--paper)}}
+#menu i{grid-area:1/1;width:20px;height:2px;border-radius:2px;background:currentColor;transition:transform .4s cubic-bezier(.3,.9,.2,1),opacity .2s}
+#menu i:first-child{transform:translateY(-6.500px)}#menu i:last-child{transform:translateY(6.500px)}
+#menu[aria-expanded=true] i:first-child{transform:rotate(45deg)}#menu[aria-expanded=true] i:last-child{transform:rotate(-45deg)}#menu[aria-expanded=true] i:nth-child(2){opacity:0}
+.night svg{grid-area:1/1;width:22px;height:22px;transition:transform .5s cubic-bezier(.3,.9,.2,1),opacity .3s}
+.night .sun{transform:rotate(-90deg) scale(.3);opacity:0}
+[data-theme=night] .night .sun{transform:none;opacity:1}[data-theme=night] .night .moon{transform:rotate(90deg) scale(.3);opacity:0}
+#sheet{position:absolute;z-index:1;right:-12px;top:-12px;width:min(430px,calc(100vw - 2*var(--pad) + 24px));padding:84px 34px 30px;border-radius:37px;color:var(--ink);background:color-mix(in srgb,var(--paper) 84%,transparent);box-shadow:var(--rim);backdrop-filter:blur(26px) saturate(1.3);-webkit-backdrop-filter:blur(26px) saturate(1.3);clip-path:inset(12px 12px calc(100% - 62px) calc(100% - 62px) round 25px);visibility:hidden;opacity:0;transition:clip-path .5s cubic-bezier(.6,0,.2,1),opacity .2s .28s,visibility .5s}
+#sheet.on{clip-path:inset(0 0 0 0 round 37px);visibility:visible;opacity:1;transition:clip-path .6s cubic-bezier(.2,.85,.2,1),opacity .12s,visibility 0s}
+#sheet ul{list-style:none;margin:0;padding:0}
+#sheet a{display:block;font-weight:800;font-size:clamp(32px,2.75vw,42px);line-height:1.36;letter-spacing:-.045em;text-decoration:none;white-space:nowrap;opacity:0;transform:translateY(18px);transition:transform .25s,opacity .2s}
+#sheet a span{display:inline-block;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+#sheet.on a{opacity:1;transform:none;transition:transform .55s cubic-bezier(.2,.8,.2,1) calc(.08s + var(--i)*32ms),opacity .3s calc(.08s + var(--i)*32ms)}
+@media(hover:hover){#sheet.on.ready a{transition:opacity .25s}#sheet.on ul:hover a{opacity:.25}#sheet.on ul a:hover{opacity:1}#sheet a:hover span{transform:translateX(.25em)}}
+.ch{display:inline-flex;overflow:hidden;line-height:1.3;height:1.3em}
+.ch span{display:block;white-space:pre;position:relative;transition:transform .45s cubic-bezier(.3,.9,.2,1);transition-delay:calc(var(--i)*18ms)}
+.ch span::after{content:attr(data-c);position:absolute;left:0;top:100%}
+a:hover .ch span,a:focus-visible .ch span{transform:translateY(-100%)}
+@property --paper{syntax:'<color>';inherits:true;initial-value:#fff}@property --ink{syntax:'<color>';inherits:true;initial-value:#141414}@property --soft{syntax:'<color>';inherits:true;initial-value:#666}@property --line{syntax:'<color>';inherits:true;initial-value:#ddd}@property --mist{syntax:'<color>';inherits:true;initial-value:#eee}
+.melt{transition:--paper .5s,--ink .5s,--soft .5s,--line .5s,--mist .5s}
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+@media (max-width:560px),(max-width:1100px) and (orientation:portrait){.fold{top:max(14px,env(safe-area-inset-top))}#sheet{padding:78px 26px 24px}#sheet a{font-size:36px}}
+</style>
+<div class="load" id="load" role="status" aria-label="Сайт загружается" data-nosnippet><i></i><b id="num" aria-hidden="true">0</b><span aria-hidden="true">Набираю воду</span></div>
+<div class="fold" id="fold">
+  <div class="bar"><button class="night" aria-label="Тёмная тема" title="Сменить тему" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.500 14.300A8.600 8.600 0 0 1 9.700 3.500a.6.6 0 0 0-.8-.7 9.700 9.700 0 1 0 12.300 12.300.6.6 0 0 0-.7-.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.200" fill="currentColor"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"/></svg></button><button id="menu" aria-expanded="false" aria-controls="sheet" aria-label="Меню"><i></i><i></i><i></i></button></div>
+  <nav id="sheet" aria-label="Разделы сайта" inert>
+    <ul><li><a href="#top" style="--i:0"><span>Главная</span></a></li><li><a href="#work" style="--i:1"><span>Работы</span></a></li><li><a href="#about" style="--i:2"><span>Обо мне</span></a></li><li><a href="#services" style="--i:3"><span>Услуги</span></a></li><li><a href="#steps" style="--i:4"><span>Как я работаю</span></a></li><li><a href="#contact" style="--i:5"><span>Контакты</span></a></li></ul>
+  </nav>
+</div>
+
+<style>
+.nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:20px var(--pad);color:#fff;transition:color .3s,transform .45s cubic-bezier(.2,.8,.2,1)}
+.nav.away{transform:translateY(-110%)}.nav:has(:focus-visible){transform:none}
+.nav.dark{color:var(--ink)}
+.nav a{text-decoration:none;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
+.free{gap:11px}
+.free i{flex:none;width:10px;height:10px;border-radius:50%;background:#3ddc6e;position:relative}
+.free i::after{content:"";position:absolute;inset:0;border-radius:50%;background:inherit;animation:ping 2.4s ease-out infinite}
+@keyframes ping{0%{transform:scale(1);opacity:.7}70%,100%{transform:scale(3.2);opacity:0}}
+@media(prefers-reduced-motion:reduce){.free i::after{animation:none}}
+.nav .ask{padding:0 20px;border-radius:99px;background:#fff;color:var(--black)}
+.nav div{display:flex;align-items:center;gap:clamp(16px,2.4vw,36px)}
+.hero{height:460vh;background:var(--paper);color:var(--ink);position:relative}
+.pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.read{position:absolute;inset:0;padding:0 var(--pad);display:flex;align-items:center}
+.read p{width:calc(100% - var(--cw,30vw) - var(--pad)*1.6);font-weight:500;font-size:min(3.75vw,7vh);line-height:1.14;letter-spacing:-.035em;text-wrap:pretty}
+.read i{position:absolute;left:var(--pad);bottom:7vh;width:150px;height:4px;border-radius:4px;background:var(--line);overflow:hidden}
+.read i::after{content:"";position:absolute;inset:0;background:var(--ink);transform:scaleX(var(--k,0));transform-origin:0 50%}
+.hero.still{height:auto}.still .pin{position:static;height:auto;display:flex;flex-direction:column-reverse}.still .stage{height:100svh}.still .read{position:static;padding-block:14vh}.still .read p{width:100%}
+.stage{position:absolute;inset:0;transform-origin:0 0;will-change:transform,clip-path;overflow:hidden;background:#4c4a49;color:#fff}
+.back{position:absolute;right:6vw;bottom:-10.4%;height:min(100%,68vw);aspect-ratio:780/1230}
+.back img{position:absolute;left:-225.4%;top:-95.77%;width:414.9%;height:186.1%;max-width:none}
+.water{position:absolute;inset:0;width:100%;height:100%;opacity:0}
+.shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,17,22,.66),rgba(14,17,22,.42) 45%,rgba(14,17,22,0) 78%),linear-gradient(0deg,rgba(14,17,22,.5),transparent 40%),linear-gradient(180deg,rgba(14,17,22,.45),transparent 22%)}
+.nm{display:inline-block}
+.name{position:absolute;left:calc(var(--pad) - .06em);top:17%;font-weight:800;font-size:12.6vw;line-height:.9;letter-spacing:-.06em;white-space:nowrap}
+.me{position:absolute;right:6vw;bottom:-10.4%;height:min(100%,68vw);aspect-ratio:780/1230}
+.me img{position:absolute;inset:auto -2% -2%;width:104%;height:104%;object-fit:contain;object-position:50% 100%;transform-origin:50% 100%;will-change:transform}
+.intro{position:absolute;left:var(--pad);bottom:clamp(28px,6vh,64px);max-width:min(540px,46vw)}
+.intro p{font-size:clamp(28px,3.1vw,54px);line-height:1.08;font-weight:500;letter-spacing:-.035em;margin-bottom:26px}
+.only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.turn{display:grid;width:max-content;overflow:hidden;white-space:nowrap;padding:0 .1em .2em 0;margin-bottom:-.2em}
+.turn i{grid-area:1/1;font-style:normal;transform:translateY(-135%)}
+.turn i.now{transform:none;transition:transform .9s cubic-bezier(.7,0,.2,1)}
+.turn i.out{transform:translateY(135%);transition:transform .9s cubic-bezier(.7,0,.2,1)}
+@media (max-width:560px),(max-width:1100px) and (orientation:portrait){
+ .read{align-items:flex-start;padding-top:calc(var(--cb,46vh) + 26px)}
+ .read p{width:100%;font-size:min(7.3vw,3.55svh);line-height:1.16}
+ .read i{bottom:4vh}
+ .nav div a:not(.ask){display:none}.nav{gap:10px;white-space:nowrap}.nav a{font-size:14px;letter-spacing:0;flex:none}.nav .ask{padding:0 15px}.nav .free{gap:7px}
+ .name{top:18%;font-size:18vw}
+ .me,.back{right:auto;left:50%;translate:-50% 0;height:78%;bottom:-8.1%}
+ .shade{background:linear-gradient(0deg,rgba(14,17,22,.92) 14%,rgba(14,17,22,.55) 34%,transparent 52%),linear-gradient(180deg,rgba(14,17,22,.55),transparent 40%)}
+ .intro{left:0;right:0;bottom:0;max-width:none;padding:18px var(--pad) 34px}
+ .intro::before{content:"";position:absolute;inset:-90px 0 -4px;z-index:-1;background:linear-gradient(0deg,rgba(14,17,22,.94) 45%,rgba(14,17,22,.62) 72%,transparent)}
+ .me{clip-path:inset(-20% -20% calc(10.385% + 2px))}
+ .intro{isolation:isolate}
+ #facts{padding-right:58px}.intro p{font-size:min(max(31px,4.9vw),7vw);margin-bottom:16px}
+ .hero{height:380vh}.intro{padding-bottom:calc(30px + env(safe-area-inset-bottom))}</style>
+<header class="nav" id="nav">
+  <a class="free" href="#contact"><i></i>Принимаю заказы</a>
+  <div><a href="#work">Работы</a><a href="#about">Обо мне</a><a href="#services">Услуги</a><a class="ask" href="https://t.me/Ya_Kasper" target="_blank" rel="noopener">Написать в&nbsp;Telegram</a></div>
+</header>
+
+<section class="hero" id="top">
+  <div class="pin">
+  <div class="read" id="read">
+    <p id="long">Делаю лендинги, сайты компаний и интернет-магазины. Собираю их так, чтобы вы сами меняли тексты, фото и цены, без программиста. После запуска не пропадаю и остаюсь на связи.</p>
+    <i id="line" aria-hidden="true"></i>
+  </div>
+  <div class="stage" id="stage">
+    <div class="back" id="back" aria-hidden="true"><picture><source media="(max-width:560px)" srcset="img/water-m.webp"><img id="plate" src="img/water.webp" fetchpriority="high" alt=""></picture></div>
+    <canvas class="water" id="water" aria-hidden="true"></canvas>
+    <div class="shade"></div>
+    <h1 class="name" id="name"><span class="nm" id="nm">Мирзохид</span></h1>
+    <div class="me" id="me"><img id="photo" fetchpriority="high" src="img/me.webp" alt="Мирзохид в очках и светлом поло, руки скрещены, смотрит в камеру"></div>
+    <div class="intro" id="intro">
+      <p><span class="only">Сайты, которые хочется листать, к которым возвращаются и которые говорят за вас.</span><span aria-hidden="true">Сайты,<span class="turn" id="turn"><i class="now">которые хочется листать.</i><i>к которым возвращаются.</i><i>которые говорят за вас.</i></span></span></p>
+      <a class="btn" href="#contact">Обсудить сайт</a>
+    </div>
+  </div>
+  </div>
+</section>
+
+<style>
+.work{background:var(--paper);color:var(--ink);padding:max(82px,11vh) 0 12vh}
+.work h2{padding:0 var(--pad);margin-bottom:4.4vh;font-size:min(7.4vw,14vh)}
+.list{list-style:none;margin:0;padding:0}
+.row{display:flex;align-items:center;justify-content:space-between;gap:32px;color:inherit;text-decoration:none;transition:opacity .35s}
+.list li{margin:0 var(--pad);border-top:1px solid color-mix(in srgb,var(--ink) 15%,transparent)}.list li:last-child{border-bottom:1px solid color-mix(in srgb,var(--ink) 15%,transparent)}
+.row b{font-weight:500;font-size:min(4.3vw,7.2vh);line-height:1.2;padding:.24em 0;letter-spacing:-.04em;margin-left:-.03em;white-space:nowrap;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.row span{width:15em;font-size:clamp(15px,1.25vw,20px);line-height:1.35}
+.view{overflow:hidden;border-radius:22px;background:var(--mist)}
+.view div{position:absolute;inset:0;clip-path:inset(100% 0 0 0)}
+.view img{display:block;width:100%;height:auto;min-height:100%;object-fit:cover;object-position:50% 0;will-change:transform}
+.view::after{content:"";position:absolute;inset:0;z-index:99;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(20,20,20,.14)}
+#jobcap{display:none}
+@media (hover:hover) and (min-width:1101px),(hover:hover) and (min-width:561px) and (orientation:landscape){
+ .list.on .row{opacity:.16}.list.on .row.now{opacity:1}
+ .row.now b{transform:translateX(.3em)}
+ .view{position:fixed;left:0;top:0;width:min(34vw,64vh);aspect-ratio:1.38;z-index:30;pointer-events:none;opacity:0;visibility:hidden}
+}
+@media(hover:none),(max-width:560px),(max-width:1100px) and (orientation:portrait){
+ .work{padding:11vh 0 0}.work h2{margin-bottom:0;font-size:16vw}
+ .work{padding:clamp(72px,11svh,130px) 0 3svh;overflow:hidden;position:relative;z-index:2}
+ /* белое поле над «Обо мне» прячется под конец «Работ», чтобы не было пустоты */
+ .work~.about{margin-top:-11svh}.work h2{margin-bottom:clamp(18px,3.4svh,44px)}
+ .list{display:none}.hold{--ch:min(51svh,124vw);--cw:calc(var(--ch)*.74)}
+ .view{position:relative;height:var(--ch);overflow:visible;background:none;border-radius:0;perspective:1000px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}.view::after{display:none}
+ .view>div{inset:0 auto auto 50%;width:var(--cw);height:var(--ch);margin-left:calc(var(--cw)/-2);clip-path:none;border-radius:26px;overflow:visible;box-shadow:0 34px 54px -24px rgba(24,30,40,calc(.62 - var(--dim,0)*.7));will-change:transform;backface-visibility:hidden}
+ .view>div::after{content:"";position:absolute;inset:0;border-radius:inherit;background:var(--paper);opacity:var(--dim,0);box-shadow:none}.view>div::before{content:"";position:absolute;z-index:1;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(20,24,30,.15)}
+ .shot{position:absolute;inset:0;border-radius:26px;overflow:hidden;clip-path:inset(0 round 26px);background:var(--mist);transition:filter .45s}.view .aside .shot{filter:blur(.8px)}.view img{pointer-events:none;-webkit-user-drag:none}.view .pan img{width:auto;max-width:none;height:100%}
+ #jobcap{display:flex;flex-direction:column;align-items:center;text-align:center;padding:clamp(20px,3.6svh,40px) var(--pad) 0;font-size:clamp(17px,2.4vw,22px);line-height:1.35;color:var(--soft)}
+ #jobcap b{font-weight:700;font-size:min(9.4vw,58px);line-height:1.08;letter-spacing:-.05em;color:var(--ink)}#jobcap p{margin:6px 0 18px;max-width:22em;min-height:2.7em}#jobcap .btn[hidden]{display:inline-flex;visibility:hidden}
+}
+@media(hover:none) and (max-height:520px) and (orientation:landscape){.work{padding:56px 0 34px}.work~.about{margin-top:0}.work h2{font-size:46px}.hold{--ch:62svh;--cw:calc(var(--ch)*1.25);display:grid;grid-template-columns:1.5fr 1fr;align-items:center}#jobcap{align-items:flex-start;text-align:left;padding:0 0 0 64px}.hold{overflow:hidden;padding-bottom:20px}#jobcap b{font-size:32px}}
+</style>
+<section class="work" id="work">
+  <h2>Работы</h2>
+  <div class="deck" id="deck"><div class="hold">
+    <div class="view" id="view" aria-hidden="true">
+      <div><img loading="lazy" width="1373" height="2234" src="img/potolki-long.webp" alt="Сайт Потолки Стиля: монтаж подвесных потолков"></div>
+      <div><img loading="lazy" width="1373" height="1542" src="img/coswick-long.webp" alt="Сайт Coswick: интернет-магазин паркета"></div>
+      <div><img loading="lazy" width="1427" height="787" src="img/teammarket.webp" alt="Сайт TeamMarket: маркетплейс"></div>
+      <div><img loading="lazy" width="1373" height="2351" src="img/fusionfx-long.webp" alt="Сайт FusionFX: сайт для трейдинга"></div>
+      <div><img loading="lazy" width="1373" height="1319" src="img/becare-long.webp" alt="Сайт Becare: магазин приборов для ухода за кожей"></div>
+    </div>
+    <ul class="list" id="list">
+      <li><a class="row" href="https://potolki-style.ru/" target="_blank" rel="noopener"><b>Потолки Стиля</b><span>Монтаж подвесных потолков в Москве и области</span></a></li>
+      <li><a class="row" href="https://parketcoswick.ru" target="_blank" rel="noopener"><b>Coswick</b><span>Интернет-магазин паркета с каталогом и корзиной</span></a></li>
+      <li><a class="row"><b>TeamMarket</b><span>Маркетплейс: одежда, электроника, товары для дома</span></a></li>
+      <li><a class="row" href="https://kasper-web.ru/fusionfx/index.html" target="_blank" rel="noopener"><b>FusionFX</b><span>Вёрстка сайта для трейдинга на английском</span></a></li>
+      <li><a class="row" href="https://becare.store" target="_blank" rel="noopener"><b>Becare</b><span>Магазин приборов для ухода за кожей</span></a></li>
+    </ul>
+    <div id="jobcap"><p></p><a class="btn" target="_blank" rel="noopener">Открыть сайт</a></div>
+  </div></div>
+</section>
+
+<style>
+.about{height:330vh;background:var(--paper);position:relative}
+.dive{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;color:#fff;background:#171b20}
+.dive .wall{position:absolute;inset:-4%;width:108%;height:108%;object-fit:cover}
+.dive .side{position:absolute;right:-7vw;bottom:0;height:94%;width:auto;max-width:none}
+.dive::before{content:"";opacity:var(--g,1);position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(14,17,22,.8),rgba(14,17,22,.5) 40%,rgba(14,17,22,0) 68%),linear-gradient(0deg,rgba(14,17,22,.6),transparent 30%)}
+@keyframes nudge{0%,100%{transform:none}50%{transform:translateY(6px)}}
+.more{display:none}
+@media (max-width:560px),(max-width:1100px) and (orientation:portrait){.more{position:absolute;z-index:4;left:0;right:0;bottom:calc(30px + env(safe-area-inset-bottom));display:flex;justify-content:center;align-items:center;gap:8px;font-size:18px;font-weight:500;line-height:1;color:var(--ink);opacity:0;transition:opacity .2s linear;pointer-events:none}.more svg{width:20px;height:20px}.more.on svg{animation:nudge 1.5s ease-in-out infinite}}
+@media(max-width:560px) and (max-height:690px){.dive::before{background:linear-gradient(0deg,rgba(14,17,22,.97) 28%,rgba(14,17,22,.84) 45%,rgba(14,17,22,.5) 53%,transparent 64%)!important}}
+@media(min-width:561px),(max-height:690px){#more2{display:none!important}}
+#mask{position:absolute;inset:0;width:100%;height:100%;z-index:3}
+.told{position:absolute;z-index:2;left:var(--pad);bottom:clamp(30px,8vh,80px);width:min(47vw,860px)}
+.say{font-weight:500;font-size:clamp(23px,min(2.7vw,5.2vh),50px);line-height:1.2;letter-spacing:-.03em;text-wrap:pretty}
+.facts{margin-top:5vh;max-width:34em;color:rgba(255,255,255,.74);line-height:1.5}
+.facts b{display:block;font-weight:500;color:#fff;margin-bottom:6px}
+.about.still{height:auto}.still #mask{display:none}
+@media (max-width:560px),(max-width:1100px) and (orientation:portrait){.about{height:280vh}.dive .side{height:72%;right:auto;left:calc(50% - 28.2svh);bottom:25%;-webkit-mask:linear-gradient(#000 74%,transparent 99%);mask:linear-gradient(#000 74%,transparent 99%)}.dive::before{background:linear-gradient(0deg,rgba(14,17,22,.97) 24%,rgba(14,17,22,.82) 38%,rgba(14,17,22,.5) 47%,transparent 59%)}.told{right:var(--pad);width:auto}.facts{margin-top:3svh;gap:16px;font-size:15px}}
+</style>
+<section class="about" id="about"><div class="dive" id="dive">
+  <img class="wall" id="wall" loading="lazy" src="img/wall.webp" alt="">
+  <img class="side" id="side" loading="lazy" src="img/side.webp" alt="Мирзохид в очках смотрит в сторону, за ним стена воды">
+  <div class="told">
+    <p class="say" id="say">Меня зовут Мирзохид.<br>Живу&nbsp;в&nbsp;Узбекистане.<br>Более&nbsp;4&nbsp;лет делаю&nbsp;сайты, работал в&nbsp;студии и&nbsp;на&nbsp;фрилансе.</p>
+    <div class="facts" id="facts">
+      <p><b>Использую в проектах</b>React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML5, CSS3, SCSS, WordPress, Git, Gulp</p>
+    </div>
+  </div>
+  <canvas id="mask" role="img" aria-label="Обо мне"></canvas>
+  <p class="more" id="more1" aria-hidden="true">Листайте<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15M6 13l6 6 6-6"/></svg></p>
+</div></section>
+
+<style>
+.services{height:225vh;position:relative;background:var(--paper)}
+#glass{position:absolute;inset:0;width:100%;height:100%;display:none}.liquid #glass{display:block}
+.table{background:var(--paper);position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;place-items:center;padding:0 var(--pad)}
+.services h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.quad{position:relative;display:flex;width:100%;height:min(66vh,620px);perspective:1700px;--r:26px}
+.quad .c{flex:1;position:relative;transform-style:preserve-3d;will-change:transform}
+.quad .fl,.quad .in{position:absolute;inset:0;transform-style:preserve-3d}
+.fr,.bk{position:absolute;inset:0;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.fr{right:-1px;background:#23272c url(img/wall.webp) calc(var(--i)*100%/3) 40%/400% auto no-repeat;color:#fff}
+.fr span{position:absolute;top:50%;left:calc(var(--i)*-100%);width:400%;text-align:center;translate:0 -54%;font-weight:800;font-size:min(14.3vw,302px);line-height:1;letter-spacing:-.06em;white-space:nowrap}
+.bk{transform:rotateY(180deg);background:#f0f2f4;box-shadow:inset 0 0 0 1px #dfe2e6;color:#141414;border-radius:var(--r);display:flex;flex-direction:column;text-decoration:none;padding:28px 26px 0}
+.liquid .bk{background:none!important;box-shadow:none!important;--r:28px}
+[data-theme=night] .bk{color:#fff;background:#34363e;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
+[data-theme=night] :is(.bk p,.bk small){color:#d6d6da}
+.bk h3{font-weight:700;font-size:clamp(23px,2.05vw,38px);line-height:1.06;letter-spacing:-.045em;min-height:2.12em}
+.bk p{margin-top:14px;font-size:clamp(15px,1.12vw,19px);line-height:1.4;color:#33363c}
+.bk .sh{margin:auto -8px 0;height:47%;border-radius:16px;overflow:hidden;clip-path:inset(0 round 16px);background:#33343b;flex:none}
+.bk .sh img{display:block;width:100%;height:auto;will-change:transform}
+.bk small{font-size:15px;color:#33363c;padding:20px 0 30px;flex:none}
+.bk small u{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+.bk small b{color:inherit;font-weight:500}
+.bk .side-pan img{width:auto;max-width:none;height:100%}
+.bk:focus-visible{outline:4px solid var(--ink);outline-offset:-4px}
+.flat .services{height:auto}
+.orbs{display:none}
+@media (max-width:900px),(max-height:560px),(max-width:1100px) and (orientation:portrait){
+ .services{height:auto}
+ .table{position:relative;height:auto;display:block;padding:clamp(70px,11svh,130px) 0 clamp(104px,15svh,170px);background:linear-gradient(180deg,var(--paper),var(--fog) 16%,var(--fog) 66%,var(--paper) 97%)}
+ .services{--fog:#e9ebee;--o1:#fff;--o2:#dfe2e7;--o3:#aeb4bd;--gl:rgba(255,255,255,.5);--ed:rgba(255,255,255,.95)}[data-theme=night] .services{--fog:#1b1d23;--o1:#6a6f7b;--o2:#3c4049;--o3:#17191e;--gl:rgba(58,61,70,.52);--ed:rgba(255,255,255,.26)}
+ .services .table h2{position:relative;z-index:1;inset:auto;display:block;width:100%;max-width:none;transform:none;height:auto;clip-path:none;overflow:visible;text-align:left;padding:0 var(--pad);margin:0 0 clamp(22px,3.6svh,44px);font-size:min(13vw,104px)}
+ .orbs{display:block;position:absolute;inset:0;overflow:hidden;pointer-events:none;-webkit-mask:linear-gradient(#000 76%,transparent 99%);mask:linear-gradient(#000 76%,transparent 99%)}
+ .orbs i{position:absolute;left:var(--l);top:var(--t);width:var(--s);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 36% 26%,var(--o1),var(--o2) 46%,var(--o3) 100%);box-shadow:0 26px 50px -16px rgba(40,46,58,.32);will-change:transform}
+ .quad{gap:14px;height:clamp(440px,64svh,640px);overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-padding:0 var(--pad);padding:0 var(--pad);scrollbar-width:none;perspective:none;overscroll-behavior-x:contain}.quad::-webkit-scrollbar{display:none}
+ .quad .c{flex:0 0 min(80vw,430px);scroll-snap-align:start;transform-style:flat;will-change:auto}.quad :is(.fl,.in){transform-style:flat}
+ .bk,[data-theme=night] .bk{transform:none;padding:26px 24px 0;background:linear-gradient(150deg,color-mix(in srgb,var(--gl) 100%,transparent),color-mix(in srgb,var(--gl) 62%,transparent));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ed) 55%,transparent),inset 0 1.5px 1px var(--ed),0 24px 44px -26px rgba(30,36,48,.45);backdrop-filter:blur(20px) saturate(1.35);-webkit-backdrop-filter:blur(20px) saturate(1.35)}
+ .bk h3{font-size:clamp(26px,3.4svh,32px)}.bk p{font-size:17px;margin-top:8px}.bk .sh{margin:auto -10px 0;height:50%}.bk small{font-size:16px;padding:16px 0 24px}
+ .fr{display:none}.liquid .orbs{display:none}.liquid .table{background:var(--paper)}.liquid .bk{-webkit-backdrop-filter:none;backdrop-filter:none}
+ .still .orbs{display:none}
+}
+@media (max-height:520px) and (orientation:landscape){.table{padding:22px 0 44px}.services .table h2{font-size:36px;margin-bottom:12px}.quad{height:262px}.bk,[data-theme=night] .bk{padding:20px 20px 0}.bk small{padding:0 0 18px;align-self:end}.quad .c{flex-basis:min(62vw,520px)}.bk{display:grid;grid-template-columns:1fr 1.05fr;grid-template-rows:auto 1fr auto;column-gap:20px}.bk h3{min-height:0;font-size:24px}.bk p{font-size:15px}.bk .sh{grid-column:2;grid-row:1/4;height:auto;margin:0 -8px 22px 0}}
+.services.still{height:auto;padding:12vh 0}.still .table{position:static;height:auto}.still h2{position:static;width:auto;height:auto;clip-path:none;justify-self:start;margin-bottom:5vh}.still .quad{gap:18px}.still .fr{display:none}.still .bk{transform:none}
+.steps{height:380vh;position:relative;background:var(--paper)}
+.steps .hold{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;padding:110px var(--pad) 64px;display:grid;grid-template-columns:minmax(0,1fr) min(61vw,calc((100vh - 220px)*1.54));grid-template-rows:auto 1fr;column-gap:4vw}
+.steps h2{font-size:clamp(44px,5.3vw,104px);line-height:.98;letter-spacing:-.055em}
+.steps .rig{grid-column:2;grid-row:1/3;align-self:center}
+.sheet{position:relative;aspect-ratio:1373/891.65;border-radius:22px;overflow:hidden;background:#fff;color:#141414;container-type:inline-size;box-shadow:0 0 0 1px rgba(20,20,20,.1),0 34px 80px -30px rgba(20,24,30,.38);transform-origin:50% 60%}
+.sheet .addr{position:absolute;left:0;right:0;top:0;height:5cqw;z-index:4;background:#ececef;display:grid;place-items:center}
+.addr i{--d:max(8px,1.5cqw);position:absolute;left:max(13px,2.3cqw);top:50%;width:var(--d);height:var(--d);margin-top:calc(var(--d)/-2);border-radius:50%;background:#ff5f57;box-shadow:calc(var(--d)*1.62) 0 #febc2e,calc(var(--d)*3.24) 0 #28c840}
+.addr span{width:44%;height:3cqw;border-radius:9em;background:#fff;display:flex;align-items:center;justify-content:center;font-size:max(8px,1.55cqw);line-height:1;white-space:nowrap}
+.pane{position:absolute;inset:5cqw 0 0;overflow:hidden}
+.pane>img{position:absolute;left:0;top:0;width:100%;height:auto;opacity:0;will-change:transform}
+.talk{position:absolute;inset:0;padding:0 7cqw;display:flex;flex-direction:column;justify-content:center;gap:3.6cqw}
+.talk p{margin:0}.talk span{display:block;font-size:max(10px,2.1cqw);line-height:1.2;color:#6a6c74;margin-bottom:.7cqw}
+.talk b{display:block;width:max-content;font-weight:700;font-size:4.7cqw;line-height:1.1;letter-spacing:-.045em;white-space:nowrap;transform-origin:0 0;position:relative;z-index:3}
+.bl{position:absolute;left:calc(var(--x)/13.73*1%);top:calc(var(--y)/8.23*1%);width:calc(var(--w)/13.73*1%);height:calc(var(--h)/8.23*1%);opacity:0}
+.bl,.cr{background:url(img/potolki-long.webp) calc(var(--x)/(1373 - var(--w))*100%) calc(var(--y)/(2234 - var(--h))*100%)/calc(1373/var(--w)*100%) auto no-repeat}
+.okay{position:absolute;right:3cqw;bottom:3cqw;z-index:5;display:flex;align-items:center;border-radius:9em;background:#141414;color:#fff;box-shadow:0 6px 22px rgba(10,14,18,.28);font-weight:500;font-size:max(11px,2.1cqw);line-height:1;padding:1.6cqw 2.6cqw;opacity:0;overflow:hidden}
+.okay::before{content:"";position:absolute;inset:0;background:#fff;transform:scaleX(var(--o,0));transform-origin:0 50%}
+.okay em{font-style:normal;position:relative;display:grid}.okay em i{grid-area:1/1;font-style:normal;white-space:nowrap}.okay em i+i{color:#141414;opacity:0}
+.mob{position:absolute;right:0;bottom:-2%;width:23.5%;aspect-ratio:9/18.6;border-radius:9%/4.4%;background:#fff;box-shadow:0 0 0 .42vw #17181c,0 30px 60px -18px rgba(20,24,30,.55);overflow:hidden;opacity:0;padding:2.6% 1.5% 0;display:flex;flex-direction:column;gap:3.2%}
+.cr{width:var(--c);aspect-ratio:var(--w)/var(--h);flex:none}
+.rig{position:relative}
+.bar4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:26px}
+.bar4 i{height:4px;border-radius:4px;background:var(--line);overflow:hidden}
+.bar4 i::after{content:"";display:block;height:100%;border-radius:4px;background:var(--ink);transform:scaleX(var(--k,0));transform-origin:0 50%}
+#stairs{position:relative;align-self:end;min-height:13em}
+#stairs article{position:absolute;left:0;right:0;bottom:0}
+#stairs h3{font-weight:700;font-size:clamp(28px,2.9vw,54px);line-height:1.04;letter-spacing:-.045em;margin-bottom:16px}
+#stairs small{display:block;font-size:16px;color:var(--soft);margin-bottom:12px}
+#stairs p{font-size:clamp(17px,1.35vw,22px);line-height:1.42;color:var(--soft);max-width:22em}
+.steps.still{height:auto}.steps.still .hold{position:static;height:auto}.still .pane>img{opacity:1}.still :is(.talk,.bl,.bar4,.okay,.mob){display:none}.still #stairs article{position:static;margin-top:34px}
+@media (max-width:560px),(max-width:1100px) and (orientation:portrait){.steps{height:340vh}.steps .hold{padding:clamp(76px,12svh,140px) var(--pad) 24px;display:flex;flex-direction:column;gap:clamp(18px,4.4svh,58px)}.steps h2{font-size:min(13vw,104px)}.sheet{border-radius:16px}.steps .rig{align-self:stretch}.bar4{margin-top:clamp(16px,2.6svh,30px)}#stairs{flex:1;min-height:0;align-self:stretch}#stairs article{bottom:auto;top:0}
+ #stairs h3{font-size:clamp(26px,4.1svh,50px);margin-bottom:clamp(10px,1.7svh,18px)}#stairs p{font-size:clamp(16px,2.25svh,25px);max-width:24em}#stairs small{font-size:clamp(15px,1.95svh,20px);margin-bottom:8px}
+ .talk{gap:3cqw}.talk span{font-size:max(12px,2.1cqw)}.talk b{font-size:5cqw}.okay{font-size:max(13px,2.1cqw);padding:9px 15px}.addr span{height:3.9cqw;font-size:max(10px,1.55cqw)}.mob{width:25%}.steps.still .hold{gap:30px}}
+@media(max-width:560px) and (max-height:700px){#stairs p{padding-right:56px}}
+@media (max-height:520px) and (orientation:landscape){.steps .hold{padding:20px var(--pad) 18px;grid-template-columns:minmax(0,1fr) min(52vw,calc((100svh - 62px)*1.54))}.steps .rig{align-self:center}.steps h2{font-size:36px}#stairs{min-height:0;height:100%}#stairs h3{font-size:23px;margin-bottom:8px}#stairs p{font-size:15px}#stairs small{font-size:14px;margin-bottom:6px}.bar4{margin-top:12px}}
+</style>
+<section class="services" id="services"><div class="table" id="table">
+  <canvas id="glass" aria-hidden="true"></canvas>
+  <div class="orbs" id="orbs" aria-hidden="true"><i style="--s:min(46vw,300px);--l:62%;--t:4%;--p:.10"></i><i style="--s:min(62vw,420px);--l:-24%;--t:27%;--p:.22"></i><i style="--s:min(34vw,240px);--l:66%;--t:44%;--p:.34"></i><i style="--s:min(56vw,380px);--l:26%;--t:66%;--p:.16"></i><i style="--s:min(50vw,340px);--l:112%;--t:30%;--p:.28"></i><i style="--s:min(30vw,210px);--l:128%;--t:70%;--p:.40"></i></div>
+  <h2>Мои услуги</h2>
+  <div class="quad" id="quad">
+    <article class="c" style="--i:0"><div class="fl"><div class="in"><div class="fr" aria-hidden="true"><span>Мои услуги</span></div>
+      <a class="bk" href="https://potolki-style.ru/" target="_blank" rel="noopener"><h3>Лендинги</h3><p>Одна страница под одну задачу: собрать заявки на услугу или продукт.</p><div class="sh"><img loading="lazy" src="img/potolki-long-s.webp" width="760" height="1237" alt=""></div><small>Пример: <u>Потолки Стиля</u></small></a></div></div></article>
+    <article class="c" style="--i:1"><div class="fl"><div class="in"><div class="fr" aria-hidden="true"><span>Мои услуги</span></div>
+      <a class="bk" href="https://kasper-web.ru/fusionfx/index.html" target="_blank" rel="noopener"><h3>Многостраничные сайты</h3><p>О компании, услуги, блог, контакты. Понятная структура и навигация.</p><div class="sh"><img loading="lazy" src="img/fusionfx-long-s.webp" width="760" height="1301" alt=""></div><small>Пример: <u>FusionFX</u></small></a></div></div></article>
+    <article class="c" style="--i:2"><div class="fl"><div class="in"><div class="fr" aria-hidden="true"><span>Мои услуги</span></div>
+      <a class="bk"><h3>Интернет-магазины</h3><p>Каталог, корзина, выбор оплаты и доставки. Заказ без звонка.</p><div class="sh side-pan"><img loading="lazy" src="img/teammarket-s.webp" width="760" height="419" alt=""></div><small>Пример: <b>TeamMarket</b></small></a></div></div></article>
+    <article class="c" style="--i:3"><div class="fl"><div class="in"><div class="fr" aria-hidden="true"><span>Мои услуги</span></div>
+      <a class="bk" href="https://parketcoswick.ru" target="_blank" rel="noopener"><h3>Сайты на WordPress</h3><p>Сами правите тексты, фото и цены. Могу вести сайт после запуска.</p><div class="sh"><img loading="lazy" src="img/coswick-long-s.webp" width="760" height="854" alt=""></div><small>Пример: <u>Coswick</u></small></a></div></div></article>
+  </div>
+</div></section>
+<section class="steps" id="steps"><div class="hold">
+  <h2>Как я работаю</h2>
+  <div class="rig" aria-hidden="true">
+    <div class="sheet" id="proto">
+      <div class="addr"><i></i><span id="addr"></span></div>
+      <div class="pane" id="view4">
+        <div class="bl" style="--x:20;--y:388;--w:418;--h:64"></div>
+        <div class="bl" style="--x:19;--y:472;--w:392;--h:52"></div>
+        <div class="bl" style="--x:19;--y:556;--w:219;--h:38"></div>
+        <div class="bl" style="--x:28;--y:28;--w:194;--h:62"></div>
+        <div class="bl" style="--x:248;--y:22;--w:188;--h:76"></div>
+        <div class="bl" style="--x:477;--y:50;--w:182;--h:20"></div>
+        <div class="bl" style="--x:778;--y:50;--w:277;--h:20"></div>
+        <div class="bl" style="--x:1110;--y:42;--w:210;--h:36"></div>
+        <div class="bl" style="--x:56;--y:140;--w:1262;--h:24"></div>
+        <div class="bl" style="--x:475;--y:193;--w:438;--h:590"></div>
+        <div class="bl" style="--x:927;--y:193;--w:438;--h:590"></div>
+        <div class="talk" id="talk"><p><span>Чем вы занимаетесь?</span><b>Монтируем подвесные потолки</b></p><p><span>Для кого?</span><b>Квартиры, офисы, коммерция</b></p><p><span>Что человек должен сделать на сайте?</span><b>Написать нам в Telegram</b></p></div>
+        <img id="live" loading="lazy" src="img/potolki-long.webp" width="1373" height="2234" alt="">
+        <div class="okay" id="okay"><em><i>Одобрить дизайн</i><i>Дизайн одобрен</i></em></div>
+      </div>
+    </div>
+    <div class="mob" id="mob"><i class="cr" style="--x:28;--y:28;--w:194;--h:62;--c:50%"></i><i class="cr" style="--x:20;--y:388;--w:418;--h:64;--c:96%"></i><i class="cr" style="--x:19;--y:472;--w:392;--h:52;--c:96%"></i><i class="cr" style="--x:19;--y:556;--w:219;--h:38;--c:74%"></i><i class="cr" style="--x:475;--y:193;--w:438;--h:590;--c:100%"></i></div>
+    <div class="bar4" id="bar4"><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div id="stairs">
+    <article><small>Шаг 1 из 4</small><h3>Вы рассказываете о&nbsp;бизнесе</h3><p>Отвечаете на простые вопросы. Разбираться в сайтах не нужно.</p></article>
+    <article><small>Шаг 2 из 4</small><h3>Показываю дизайн, вы&nbsp;одобряете</h3><p>Вы заранее видите, каким будет сайт. Дальше иду только после вашего «да».</p></article>
+    <article><small>Шаг 3 из 4</small><h3>Собираю и проверяю</h3><p>Чтобы сайтом было удобно пользоваться и с телефона, и с компьютера.</p></article>
+    <article><small>Шаг 4 из 4</small><h3>Запускаю и остаюсь на&nbsp;связи</h3><p>Сайт открыт для ваших клиентов. Показываю, как самому менять тексты, фото и цены.</p></article>
+  </div>
+<p class="more" id="more2" aria-hidden="true">Листайте<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15M6 13l6 6 6-6"/></svg></p>
+</div></section>
+
+<style>
+.contact{position:relative;height:270vh}
+.end{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.scene{position:absolute;inset:0;overflow:hidden;color:#fff;background:#070c0d}
+.tree{position:absolute;left:0;top:0;width:100vw;will-change:transform}
+.tree img{position:absolute;inset:0;width:100%;height:100%}
+#lit{opacity:0;position:absolute;inset:0}
+.fire{position:absolute;inset:0;width:100%;height:100%;mix-blend-mode:screen;pointer-events:none}
+.scene::after{content:"";position:absolute;inset:0;opacity:var(--v,0);background:linear-gradient(180deg,rgba(6,16,18,.66),rgba(6,16,18,.1) 36%,transparent 52%),linear-gradient(75deg,rgba(6,16,18,.88),rgba(6,16,18,.48) 34%,transparent 56%)}
+.contact h2{position:absolute;z-index:2;left:var(--pad);right:var(--pad);top:12vh;color:#fff;font-size:min(7.3vw,16vh);line-height:.94;white-space:nowrap;text-shadow:0 0 .55em rgba(4,14,14,.6)}
+.mac{position:absolute;left:0;top:0;z-index:3;aspect-ratio:3/2;container-type:inline-size;will-change:transform}
+.mac::before{content:"";position:absolute;left:-1%;right:-1%;bottom:-2.5%;height:15%;border-radius:50%;background:rgba(0,0,0,.62);filter:blur(1.6cqw)}
+/* рука выбирает таблетку: подушечка указательного стоит в точке 0,0 */
+.hand{position:absolute;left:0;top:0;width:27cqw;aspect-ratio:328/960;margin:-5.6cqw 0 0 -11.7cqw;pointer-events:none;visibility:hidden;transform-origin:43.4% 100%;will-change:transform;filter:drop-shadow(0 1.4cqw 2cqw rgba(0,0,0,.5))}
+.hand img{position:absolute;inset:0;width:100%;height:100%}.hand .r,.hand .b{opacity:0;transition:opacity .4s}
+.mac[data-to=red] .hand .r,.mac[data-to=blue] .hand .b{opacity:1}
+.mac .base{position:absolute;left:0;top:73.4375%;width:100%}
+.mac .hinge{position:absolute;inset:0;perspective:262cqw;perspective-origin:50% 73.4375%}
+.mac .lid{position:absolute;left:0;top:0;width:100%;height:73.4375%;transform-origin:50% 100%;transform-style:preserve-3d}
+.mac .front,.mac .rear{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.mac .front>img{position:absolute;inset:0;width:100%;height:100%}
+.mac .rear{inset:1.8% 10.6% 0 10.8%;border-radius:1.6cqw 1.6cqw .5cqw .5cqw;transform:rotateY(180deg);background:linear-gradient(0deg,#45454a,#7d7e84 55%,#a3a4aa);box-shadow:inset 0 -.18cqw 0 rgba(255,255,255,.35),inset 0 0 0 .1cqw rgba(255,255,255,.16)}
+.screen{position:absolute;left:12.5%;top:7.4%;width:75.2%;height:86.6%;overflow:hidden;color:#fff;border-radius:.4cqw}
+.screen canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity 1.1s}
+.mac.boot .screen canvas{opacity:1;transition-duration:.25s}.mac.pick .screen canvas{opacity:.3}
+.screen h3{position:absolute;left:0;right:0;top:15%;text-align:center;font-weight:600;font-size:5.9cqw;line-height:1.1;letter-spacing:-.03em;min-height:1.1em}
+.pill{position:absolute;top:36%;width:50%;height:56%;text-align:center;text-decoration:none;color:#fff;font-weight:500;font-size:2.95cqw;letter-spacing:-.02em;opacity:0;transform:translateY(8%) scale(.86);pointer-events:none;transition:opacity .5s,transform .8s cubic-bezier(.2,1.3,.3,1)}
+.pill.red{left:0}.pill.blue{right:0;transition-delay:.18s}
+.mac.pick .pill{opacity:1;transform:none;pointer-events:auto}
+.cap{display:block;position:relative;width:80%;margin:0 auto -2%;animation:hang 4.6s ease-in-out infinite alternate;transition:filter .35s,scale .45s cubic-bezier(.2,1.3,.3,1)}
+.pill img{display:block;width:100%}
+.pill svg{position:absolute;left:50%;top:51.4%;width:4.4cqw;height:4.4cqw;transform:translate(-53%,-50%);filter:drop-shadow(0 .1cqw .5cqw rgba(0,0,0,.55))}
+.pill.blue .cap{animation-delay:-2.3s}
+@keyframes hang{from{transform:translateY(-2.5%) rotate(-1.6deg)}to{transform:translateY(2.5%) rotate(1.6deg)}}
+.pill:focus-visible{outline:2px solid #fff;outline-offset:-4px;border-radius:12px}
+.mac[data-to] .pill{opacity:.4}.mac[data-to=red] .red,.mac[data-to=blue] .blue{opacity:1}
+.mac[data-to=red] .red .cap,.mac[data-to=blue] .blue .cap{scale:1.14;filter:brightness(1.45) saturate(1.1)}
+.cast{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:0;mix-blend-mode:screen;transition:opacity .6s}
+.cast.red{background:radial-gradient(70% 90% at 33% 74%,rgba(255,24,36,.5),rgba(190,0,20,.2) 48%,transparent 82%)}
+.cast.blue{background:radial-gradient(70% 90% at 33% 74%,rgba(20,96,255,.55),rgba(0,50,210,.22) 48%,transparent 82%)}
+.cast.on{opacity:1}
+@media(prefers-reduced-motion:reduce){.cap{animation:none}}
+.rise{position:fixed;z-index:27;right:var(--pad);bottom:24px;width:56px;height:56px;padding:0;border:0;border-radius:50%;display:grid;place-items:center;overflow:hidden;cursor:pointer;color:var(--ink);background:color-mix(in srgb,var(--paper) 76%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 13%,transparent),0 8px 26px -12px rgba(20,24,30,.35);backdrop-filter:blur(18px) saturate(1.3);-webkit-backdrop-filter:blur(18px) saturate(1.3);visibility:hidden;opacity:0;transform:translateY(24px) scale(.8);transition:transform .5s cubic-bezier(.2,.9,.2,1),opacity .3s,visibility .5s,background .25s,color .25s}
+.rise.on{visibility:visible;opacity:1;transform:none}@keyframes come{from{opacity:0;scale:.6}}.rise.under{top:var(--rt,14px);right:var(--rr,130px);bottom:auto;width:var(--rs,46px);height:var(--rs,46px);transition:none;animation:come .45s cubic-bezier(.2,.8,.2,1)}
+.rise svg{width:24px;height:24px}
+.rise:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+@media(hover:hover){.rise:hover{background:var(--ink);color:var(--paper)}.rise:hover svg{animation:up .5s cubic-bezier(.3,.8,.2,1)}}
+@keyframes up{0%{transform:none}49%{transform:translateY(-44px)}50%{transform:translateY(44px)}100%{transform:none}}
+.nav.light{color:#fff}
+@media (max-width:560px),(max-width:1100px) and (orientation:portrait){.contact{height:290vh}.contact h2{white-space:normal;font-size:13.4vw;top:10vh}.scene::after{background:linear-gradient(180deg,rgba(6,16,18,.6),transparent 40%),linear-gradient(0deg,rgba(6,16,18,.94) 14%,rgba(6,16,18,.55) 36%,transparent 54%)}.contact{height:250vh}.pill{font-size:3.75cqw;line-height:1.15}.cap{width:88%}.screen h3{font-size:6.6cqw;top:8%}.pill{top:27%}.pill svg{width:5.2cqw;height:5.2cqw}.cast.red,.cast.blue{background-position:50% 100%}.rise{bottom:calc(18px + env(safe-area-inset-bottom))}}
+</style>
+<section class="contact" id="contact">
+  <div class="end" id="end">
+    <div class="scene" id="scene">
+      <div class="tree" id="tree"><picture><source media="(min-aspect-ratio:21/20)" srcset="img/wide-dark.webp"><img loading="lazy" srcset="img/tree-off.webp 1100w, img/tree-dark.webp 1932w" sizes="(max-width:760px) 230vw, 140vw" src="img/tree-dark.webp" alt=""></picture><picture id="lit"><source media="(min-aspect-ratio:21/20)" srcset="img/wide.webp 1920w, img/wide-xl.webp 2880w" sizes="100vw"><img loading="lazy" srcset="img/tree-tall-m.webp 1080w, img/tree-tall.webp 1932w, img/tree-xl.webp 2880w" sizes="(max-width:760px) 140vw, 140vw" src="img/tree-tall.webp" alt="Мирзохид сидит в кресле под деревом с огоньками, пальцы сложены домиком, смотрит в камеру"></picture></div>
+      <canvas class="fire" id="fire" aria-hidden="true"></canvas>
+    </div>
+    <h2 id="ask">Расскажите о&nbsp;задаче</h2>
+    <div class="cast red" id="castred"></div><div class="cast blue" id="castblue"></div>
+    <div class="mac" id="mac">
+      <img class="base" src="img/mac-base.webp" alt="" loading="lazy">
+      <div class="hinge"><div class="lid" id="lid">
+        <div class="rear"></div>
+        <div class="front"><img src="img/mac-lid.webp" alt="" loading="lazy">
+          <div class="screen"><canvas id="rain" aria-hidden="true"></canvas><h3 id="quest" aria-label="С чего начнём?"></h3>
+            <a class="pill red" data-c="red" href="https://t.me/Ya_Kasper?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%9C%D0%B8%D1%80%D0%B7%D0%BE%D1%85%D0%B8%D0%B4%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82." target="_blank" rel="noopener"><span class="cap"><img src="img/pill-red.webp" alt="" loading="lazy"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 3.3 2.5 10.8c-.9.35-.86 1.6.05 1.9l4.7 1.5 1.8 5.6c.25.8 1.25 1 1.8.38l2.5-2.7 4.75 3.5c.65.48 1.58.12 1.74-.67L23 4.5c.18-.86-.6-1.55-1.4-1.2ZM9.9 14.9l-.5 3-1.2-4.2 9.3-6.3c.25-.15.48.17.27.37Z"/></svg></span>Обсудить проект</a>
+            <a class="pill blue" data-c="blue" href="https://t.me/Ya_Kasper?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%9C%D0%B8%D1%80%D0%B7%D0%BE%D1%85%D0%B8%D0%B4%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%2C%20%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%20%D1%81%D0%B0%D0%B9%D1%82." target="_blank" rel="noopener"><span class="cap"><img src="img/pill-blue.webp" alt="" loading="lazy"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 3.3 2.5 10.8c-.9.35-.86 1.6.05 1.9l4.7 1.5 1.8 5.6c.25.8 1.25 1 1.8.38l2.5-2.7 4.75 3.5c.65.48 1.58.12 1.74-.67L23 4.5c.18-.86-.6-1.55-1.4-1.2ZM9.9 14.9l-.5 3-1.2-4.2 9.3-6.3c.25-.15.48.17.27.37Z"/></svg></span>Узнать цену</a>
+          </div></div>
+      </div></div>
+      <div class="hand" id="hand" aria-hidden="true"><img src="img/hand.webp" alt="" loading="lazy"><img class="r" src="img/hand-red.webp" alt="" loading="lazy"><img class="b" src="img/hand-blue.webp" alt="" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+<button class="rise" id="rise" aria-label="Наверх, на первый экран"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg></button>
+
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/lenis.min.js"></script>
+<script src="js/glass.js"></script>
+<script src="js/water.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i), calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+window.ROW='(max-width:900px),(max-height:560px),(max-width:1100px) and (orientation:portrait)';const phone=matchMedia('(max-width:560px),(max-width:1100px) and (orientation:portrait)');
+gsap.registerPlugin(ScrollTrigger);
+
+// куда ведёт ссылка меню: сразу к содержанию раздела, а не к его заставке
+const spot=id=>{const e=$(id),y=e.getBoundingClientRect().top+scrollY,run=e.offsetHeight-innerHeight,k=calm?0:{services:matchMedia(ROW).matches?0:.93,steps:.09,contact:1}[id]||0;return Math.round(y+Math.max(0,run)*k-(id==='about'?parseFloat(getComputedStyle(e).marginTop)||0:0))};
+// точка, куда закрывается заставка
+function place(){
+  const w=$('stage').clientWidth,ht=$('stage').clientHeight,m=$('me'),b=phone.matches;
+  const x=b?w/2:m.offsetLeft+m.offsetWidth*.52,y=m.offsetTop+m.offsetHeight*.42;
+  return{x,y};
+}
+let p=place();
+addEventListener('resize',()=>{p=place()});
+
+if(!calm){
+  // у мака своя плавная прокрутка, вторая поверх неё только тормозит
+  const lenis=window.smooth=new Lenis({lerp:.11,smoothWheel:!/Mac/.test(navigator.platform)});
+  lenis.on('scroll',ScrollTrigger.update);
+  gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
+  document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{if(a.closest('#sheet'))return;e.preventDefault();ride(a.getAttribute('href').slice(1))}));
+
+  const enter=gsap.timeline({paused:true,defaults:{ease:'expo.out'}});window.enterHero=()=>enter.play();
+  enter.from('#photo',{yPercent:18,opacity:0,duration:1.5},.25);
+  enter.from('#nm',{xPercent:-10,opacity:0,duration:1.4},.3);
+  gsap.set('#intro>*',{y:46,opacity:0});window.enterText=()=>gsap.to('#intro>*',{y:0,opacity:1,duration:1.1,stagger:.09,ease:'expo.out'});
+
+
+  // первый экран сжимается в карточку, из-под неё открывается абзац; дальше он стоит, пока его не дочитают
+  const card={k:0};let to0;
+  const aim=()=>{const w=$('stage').clientWidth,h=$('stage').clientHeight,m=$('me'),pad=parseFloat(getComputedStyle($('read')).paddingLeft),st=$('read').style;
+    if(phone.matches){const cw=w-pad*2,ch=h*.35,z=cw/w,rh=ch/z,t=Math.min(h-rh,m.offsetTop+m.offsetHeight*.015);st.setProperty('--cb',78+ch+'px');return{z,t,b:h-t-rh,l:0,r:0,x:pad,y:78-t*z}}
+    const ch=h*.76,cw=Math.min(w*.31,ch*.78),t=h*.07,z=ch/(h-t),rw=cw/z,l=Math.min(w-rw,Math.max(0,m.offsetLeft+m.offsetWidth*.5-rw/2));
+    st.setProperty('--cw',cw+'px');return{z,t,b:0,l,r:w-l-rw,x:w-pad-cw-l*z,y:(h-ch)/2+h*.03-t*z}};
+  const fit=()=>{const k=card.k,z=1+(to0.z-1)*k,s=$('stage').style;
+    s.transform=k?`translate(${to0.x*k}px,${to0.y*k}px) scale(${z})`:'none';
+    s.clipPath=k?`inset(${to0.t*k}px ${to0.r*k}px ${to0.b*k}px ${to0.l*k}px round ${Math.min(1,k*3)*30/z}px)`:'none'};
+  const measure=()=>{to0=aim();fit()};measure();addEventListener('resize',measure);addEventListener('load',measure);
+  const long=$('long');long.replaceChildren(...long.textContent.split(' ').flatMap(w=>{const e=document.createElement('span');e.textContent=w;return[e,' ']}));
+  gsap.set('#long span',{opacity:.2});
+  const bar={k:0};
+  gsap.timeline({defaults:{ease:'none'},scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom bottom',scrub:.5}})
+    .to(card,{k:1,duration:2.3,ease:'power2.inOut',onUpdate:fit},0)
+    .fromTo('#intro',{autoAlpha:1},{autoAlpha:0,duration:.5,immediateRender:false},.15)
+    .fromTo('#name',{autoAlpha:1},{autoAlpha:0,duration:.55,immediateRender:false},.3)
+    .to('#long span',{opacity:1,duration:.5,stagger:{amount:3.6}},2.2)
+    .to(bar,{k:1,duration:4.1,onUpdate:()=>$('line').style.setProperty('--k',bar.k)},2.2)
+    .to({},{duration:.7});
+
+  // имя и фото чуть отвечают на мышь; фонтан стоит на месте и просто течёт
+  if(matchMedia('(hover:hover)').matches){
+    const to=(t,k,d)=>gsap.quickTo(t,k,{duration:d,ease:'power3.out'}),L=[[to('#photo','x',.9),to('#photo','y',.9),-13,-8],[to('#name','x',1.2),to('#name','y',1.2),16,9]];
+    $('stage').addEventListener('pointermove',e=>{if($('load'))return;const u=e.clientX/innerWidth-.5,v=e.clientY/innerHeight-.5;for(const[x,y,a,b]of L){x(u*a*2);y(v*b*2)}});
+  }
+}else{gsap.set('.contact',{height:'100svh'});$('line').remove();$('top').classList.add('still');$('about').classList.add('still');$('steps').classList.add('still')}
+
+ScrollTrigger.create({trigger:'.hero',start:()=>'top -'+innerHeight*.45,onEnter:()=>$('nav').classList.add('dark'),onLeaveBack:()=>$('nav').classList.remove('dark')});
+
+if(!calm){
+  const say=$('say');[...say.childNodes].forEach(t=>{if(t.nodeType===3)t.replaceWith(...t.textContent.split(/( )/).filter(Boolean).map(w=>{if(w===' ')return w;const e=document.createElement('span');e.textContent=w;return e}))});
+  // обо мне: лист с прорезанными буквами, в прорезях видно фото; при прокрутке пролетаем сквозь букву
+  {const cv=$('mask'),c=cv.getContext('2d'),fly={k:0};let W,H,fs,ox,oy,tx,ty,top;
+   const size=()=>{const d=Math.min(devicePixelRatio||1,1.6);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;c.setTransform(d,0,0,d,0,0);
+     const two=phone.matches,rows=two?['Обо','мне']:['Обо мне'];fs=100;c.font='800 100px Geologica,Arial,sans-serif';c.letterSpacing='-6px';
+     const w=Math.max(...rows.map(r=>c.measureText(r).width));fs=100*(W*(two?.8:.965))/w;c.font=`800 ${fs}px Geologica,Arial,sans-serif`;c.letterSpacing=-fs*.06+'px';
+     const lh=fs*.86;top=H/2-(rows.length-1)*lh/2+fs*.35;tx=(W-Math.max(...rows.map(r=>c.measureText(r).width))-fs*.0)/2;cv.rows=rows;cv.lh=lh;
+     const wid=t=>c.measureText(t).width;cv.xs=rows.map(r=>two?(W-wid(r)-fs*.06)/2:tx);
+     // цель полёта: левая ножка буквы «м»; на телефоне левая ножка «н», она почти по центру, и слово не уезжает в угол
+     const pre=two?0:c.measureText('Обо ').width;ox=tx+pre+fs*.145;oy=top+(two?lh:0)-fs*.26;if(two)ox=cv.xs[1]+wid('м')+fs*.15;draw()};
+   const draw=()=>{const k=fly.k;cv.style.visibility=k>=1?'hidden':'visible';if(k>=1)return;
+     const z=Math.exp(Math.log(phone.matches?64:46)*k),gx=ox+(W/2-ox)*Math.min(1,k*1.5),gy=oy+(H/2-oy)*Math.min(1,k*1.5);
+     c.globalCompositeOperation='source-over';c.fillStyle=getComputedStyle(document.documentElement).getPropertyValue('--paper');c.fillRect(0,0,W,H);
+     c.save();c.globalCompositeOperation='destination-out';c.translate(gx,gy);c.scale(z,z);c.translate(-ox,-oy);c.fillStyle='#000';cv.rows.forEach((r,i)=>c.fillText(r,cv.xs[i],top+i*cv.lh));c.restore()};
+   window.drawMask=draw;document.fonts.ready.then(size);size();addEventListener('resize',size);
+   gsap.timeline({defaults:{ease:'none'},scrollTrigger:{trigger:'.about',start:'top 12%',end:'bottom bottom',scrub:.4}})
+     .to(fly,{k:1,duration:phone.matches?1.7:2,ease:'power1.in',onUpdate:draw},phone.matches?.42:.12)
+     .fromTo('#dive',{'--g':.25},{'--g':1,duration:.8},phone.matches?1:1.2)
+     // на телефоне в буквах только вода, человек поднимается, когда уже пролетаем сквозь надпись
+     .fromTo('#side',phone.matches?{scale:1.1,yPercent:104,transformOrigin:'50% 100%'}:{scale:1.22,yPercent:27,transformOrigin:'60% 100%'},{scale:1,yPercent:0,duration:phone.matches?1.15:2.3,ease:phone.matches?'power2.out':'power1.out'},phone.matches?.98:0)
+     .fromTo('#side',{xPercent:0},{xPercent:phone.matches?0:23,duration:1,ease:'power2.inOut'},1.45)
+     .fromTo('#wall',{scale:1.35},{scale:1,duration:2.6,ease:'power1.out'},0)
+     .fromTo('#say>*',{opacity:0},{opacity:1,duration:.25,stagger:{amount:.85}},1.75)
+     .fromTo('#facts',{autoAlpha:0},{autoAlpha:1,duration:.3},2.75).to({},{duration:.45});
+   if(matchMedia('(hover:hover)').matches){const q=(t,k)=>gsap.quickTo(t,k,{duration:1,ease:'power3.out'}),a=q('#side','x'),b=q('#side','y'),e=q('#wall','x');
+     $('dive').addEventListener('pointermove',v=>{const u=v.clientX/innerWidth-.5;a(-u*30);b((v.clientY/innerHeight-.5)*-10);e(u*24)})}}
+  // как я работаю: ответы клиента разлетаются по странице и становятся его сайтом
+  {const T=gsap.utils.toArray('#stairs article'),B=gsap.utils.toArray('.bl'),K=[...$('bar4').children],live=$('live'),sheet=$('proto'),view=$('view4'),mob=$('mob'),A=gsap.utils.toArray('#talk b'),Q=gsap.utils.toArray('#talk span'),url='potolki-style.ru',ty={n:0};
+   gsap.set(T.slice(1),{autoAlpha:0,y:40});gsap.set(A,{autoAlpha:0,y:14});gsap.set(Q,{opacity:.35});
+   const big=()=>!phone.matches,to=(k,i)=>{const a=A[i],b=B[i];return k==='x'?b.offsetLeft-a.offsetLeft:k==='y'?b.offsetTop-a.offsetTop:b.offsetWidth/a.offsetWidth};
+   const tl=gsap.timeline({defaults:{ease:'none'},scrollTrigger:{trigger:'#steps',start:'top 40%',end:'bottom bottom',scrub:.45,invalidateOnRefresh:true}});
+   tl.fromTo(sheet,{scale:.9,y:70},{scale:1,y:0,duration:.45,ease:'power2.out'},0);
+   A.forEach((a,i)=>tl.to(Q[i],{opacity:1,duration:.08},.25+i*.22).to(a,{autoAlpha:1,y:0,duration:.14,ease:'power2.out'},.33+i*.22));
+   tl.to(Q,{opacity:0,duration:.1},1.02);
+   A.forEach((a,i)=>tl.to(a,{x:()=>to('x',i),y:()=>to('y',i),scale:()=>to('s',i),duration:.34,ease:'power2.inOut'},1.04+i*.05).to(a,{autoAlpha:0,duration:.1},1.36+i*.05).to(B[i],{opacity:1,duration:.1},1.34+i*.05));
+   tl.fromTo(B.slice(3),{opacity:0,y:18},{opacity:1,y:0,duration:.16,stagger:.03,ease:'power2.out'},1.46)
+     .fromTo('#okay',{opacity:0,y:20},{opacity:1,y:0,duration:.1},1.72).fromTo('#okay',{'--o':0},{'--o':1,duration:.12},1.88).to('#okay i:first-child',{opacity:0,duration:.05},1.9).to('#okay i:last-child',{opacity:1,duration:.05},1.92).to('#okay',{opacity:0,duration:.08},2.12)
+     .to(live,{opacity:1,duration:.04},2.06)
+     .to(sheet,{scale:()=>big()?.84:.8,xPercent:()=>big()?-8:-10,duration:.3,ease:'power2.inOut'},2.12)
+     .fromTo(mob,{opacity:0,y:120},{opacity:1,y:0,duration:.3,ease:'power2.out'},2.22)
+     .fromTo('#mob .cr',{opacity:0,y:14},{opacity:1,y:0,duration:.12,stagger:.05,ease:'power2.out'},2.38)
+     .to(mob,{opacity:0,y:120,duration:.22,ease:'power2.in'},3.04).to(sheet,{scale:1,xPercent:0,duration:.26,ease:'power2.inOut'},3.08)
+     .to(ty,{n:url.length,duration:.25,onUpdate:()=>$('addr').textContent=url.slice(0,Math.round(ty.n))},3.2)
+     .to(live,{y:()=>view.clientHeight-live.offsetHeight,duration:.65,ease:'sine.inOut'},3.45).to({},{duration:.12},4.1);
+   K.forEach((k,i)=>tl.to(k,{'--k':1,duration:1},i*1.02));
+   for(let i=1;i<4;i++)tl.to(T[i-1],{autoAlpha:0,y:-40,duration:.12,ease:'power1.in'},i*1.02-.04).to(T[i],{autoAlpha:1,y:0,duration:.18,ease:'power2.out'},i*1.02+.08)}
+  ScrollTrigger.create({trigger:'.contact',start:'top 6%',onEnter:()=>$('nav').classList.add('light'),onLeaveBack:()=>$('nav').classList.remove('light')});
+  // стрелка как лифт: анимации замирают, каждый раздел сжимается до одного экрана-этажа, и этажи просто проезжают мимо
+  const ride=id=>{if(window.riding)return;const goal=$(id),Y=()=>id==='top'?0:spot(id),abs=e=>Math.round(e.getBoundingClientRect().top+scrollY);
+    const at=[...document.querySelectorAll('section')].filter(e=>e.getBoundingClientRect().top<=1).pop()||$('top');
+    if(at===goal)return smooth.scrollTo(Y(),{duration:1,force:true});
+    window.riding=true;const all=ScrollTrigger.getAll(),aim=Y(),tall=['top','about','services','steps','contact'].map($).filter(e=>e.offsetHeight>innerHeight*1.5&&(e.id!=='services'||!matchMedia(ROW).matches));
+    const from=at.id==='work'&&tall.includes($('deck'))&&$('deck').getBoundingClientRect().top<=0?$('deck'):at,box=from.getBoundingClientRect(),old=scrollY;
+    // нужный раздел заранее встаёт в тот вид, в котором его увидят по приезде
+    const pose=all.filter(s=>s.animation&&goal.contains(s.trigger)).map(s=>[s,Math.max(0,Math.min(1,(aim-s.start)/(s.end-s.start)))]);
+    all.forEach(s=>s.disable(false));if(id==='work'&&at.id!=='about')all.forEach(s=>{if(s.animation&&$('about').contains(s.trigger))s.animation.progress(0)});pose.forEach(([s,p])=>s.animation.progress(p));
+    tall.forEach(e=>{e.style.height='100svh'});if(at.id!=='work'&&id!=='work')$('about').style.marginTop='0px';smooth.resize();smooth.scrollTo(Math.round(abs(from)+(tall.includes(from)?(box.bottom>=innerHeight?0:innerHeight-box.bottom):-box.top)),{immediate:true,force:true});$('rise').classList.remove('on');if(aim<old)$('nav').classList.remove('dark','light');
+    const end=id==='contact'?document.documentElement.scrollHeight-innerHeight:abs(goal),floors=Math.abs(end-scrollY)/innerHeight;
+    smooth.scrollTo(end,{duration:Math.min(1.7,.85+floors*.2),force:true,lock:true,easing:t=>t<.3?t*t/.42:t>.7?1-(1-t)**2/.42:(t-.15)/.7,onComplete:()=>{tall.forEach(e=>{e.style.height=''});$('about').style.marginTop='';smooth.resize();smooth.scrollTo(Y(),{immediate:true,force:true});all.forEach(s=>s.enable(false,false));ScrollTrigger.update();all.forEach(s=>{const w=s.animation&&s.getTween();if(w)w.progress(1)});window.riding=false;window.deskCheck?.();dispatchEvent(new Event('scroll'))}})};
+  window.ride=ride;$('rise').onclick=()=>ride('top');
+}
+// фраза первого экрана: вторая строка меняется, стекая вниз вместе с водой
+if(!calm){const w=[...$('turn').children];let k=0;setInterval(()=>{if(document.hidden||$('load')||scrollY>innerHeight*.3||window.riding)return;w.forEach(e=>e.classList.remove('out'));w[k].classList.replace('now','out');k=(k+1)%w.length;w[k].classList.add('now')},3600)}
+// телефон: «Листайте» на экранах, где картинка меняется от прокрутки; начал листать, подсказка уходит
+if(!calm&&phone.matches){const L=[['about','more1',.13,.23],['steps','more2',.16,.3]].map(([s,m,a,b])=>[$(s),$(m),a,b]),see=()=>{for(const[s,m,a,b]of L){const q=s.getBoundingClientRect(),k=-q.top/(q.height-innerHeight),v=window.riding||q.top>innerHeight?0:Math.min(1,Math.max(0,(b-k)/(b-a)));m.style.opacity=v;m.classList.toggle('on',v>0)}};addEventListener('scroll',see,{passive:true});see()}
+// ноутбук: экран включается, бежит код, появляется вопрос и две таблетки
+{const mac=$('mac'),cv=$('rain'),c=cv.getContext('2d'),Q='С чего начнём?',A='01ДАНЕТ7З5КОДСАЙТ<>/{}=+*';let on=false,tm=[],col=[],raf=0,last=0,seen=false,n=0;const S=15;
+  const fit=()=>{const w=cv.clientWidth||400,h=cv.clientHeight||230,k=Math.min(devicePixelRatio||1,2);cv.width=w*k;cv.height=h*k;c.setTransform(k,0,0,k,0,0);n=Math.ceil(w/(S*.72));col=Array.from({length:n},()=>Math.random()*-h/S);c.fillStyle='#030304';c.fillRect(0,0,w,h)};
+  const tick=t=>{raf=0;if(!on||!seen)return;raf=requestAnimationFrame(tick);if(t-last<52)return;last=t;const w=cv.clientWidth,h=cv.clientHeight,to=mac.dataset.to,rgb=to==='red'?'255,50,60':to==='blue'?'60,140,255':'61,220,110';
+    c.fillStyle='rgba(3,3,4,.16)';c.fillRect(0,0,w,h);c.font=`500 ${S}px Geologica,monospace`;
+    for(let i=0;i<n;i++){const y=col[i]*S,ch=A[Math.random()*A.length|0];c.fillStyle=`rgba(${rgb},.9)`;c.fillText(ch,i*S*.72,y);if(Math.random()<.12){c.fillStyle='rgba(235,255,242,.95)';c.fillText(ch,i*S*.72,y)}col[i]=y>h&&Math.random()>.955?0:col[i]+1}};
+  const wake=()=>{if(on&&seen&&!raf&&!calm)raf=requestAnimationFrame(tick)};
+  const later=(f,ms)=>tm.push(setTimeout(f,ms));
+  // рука выезжает, тянется к красной, сомневается, идёт к синей, так и не решается и уходит; один раз
+  let tl=null,shown=false;const stop=()=>{if(!tl)return;tl.kill();tl=null;gsap.to('#hand',{y:'+='+mac.clientWidth*.75,duration:.45,ease:'power2.in',onComplete:()=>gsap.set('#hand',{autoAlpha:0})})};
+  const doubt=()=>{if(shown||calm||!on||!seen||mac.dataset.to)return;shown=true;const m=mac.getBoundingClientRect(),w=m.width,z=mac.querySelector('.screen').getBoundingClientRect(),cx=z.left+z.width/2-m.left,far=z.top+z.height*.80-m.top,down=far+w*.62;
+    // место таблеток берём в момент, когда рука к ним пошла: к этому времени они уже встали
+    const at=(k,i,d=0)=>()=>{const m=mac.getBoundingClientRect(),b=mac.querySelector('.pill.'+k+' .cap').getBoundingClientRect();return(i?b.top+b.height*.6-m.top:b.left+b.width/2-m.left)+w*d};
+    tl=gsap.timeline({defaults:{ease:'sine.inOut'},onComplete:()=>{tl=null}}).timeScale(1.45).set('#hand',{autoAlpha:1,x:cx+w*.05,y:down,rotation:5})
+      .to('#hand',{y:far,x:cx,rotation:2,duration:.8,ease:'power2.out'})
+      .to('#hand',{x:at('red',0,.02),y:at('red',1,.035),rotation:-5,duration:.75}).call(()=>to('red'),null,'-=.3')
+      .to('#hand',{x:at('red',0),y:at('red',1),duration:.4}).to('#hand',{x:at('red',0,.012),y:at('red',1,.05),rotation:-3,duration:.5},'+=.25').to('#hand',{x:at('red',0,.004),y:at('red',1,.022),rotation:-4.5,duration:.4})
+      .to('#hand',{x:cx,y:far-w*.05,rotation:2,duration:.6},'+=.15').call(()=>to(null),null,'<.15')
+      .to('#hand',{x:at('blue',0,-.01),y:at('blue',1,.03),rotation:7,duration:.7}).call(()=>to('blue'),null,'-=.3')
+      .to('#hand',{x:at('blue',0),y:at('blue',1),duration:.4}).to('#hand',{x:at('blue',0,-.015),y:at('blue',1,.055),rotation:5,duration:.5},'+=.3')
+      .to('#hand',{x:cx+w*.03,y:far,rotation:2,duration:.65},'+=.1').call(()=>to(null),null,'<.1')
+      .to('#hand',{x:cx-w*.03,rotation:-1,duration:.45}).to('#hand',{x:cx+w*.02,rotation:2,duration:.45})
+      .to('#hand',{y:down,rotation:6,duration:.8,ease:'power2.in'},'+=.15').set('#hand',{autoAlpha:0})};
+  addEventListener('resize',()=>{if(tl){stop();to(null)}});
+  window.macPower=v=>{if(v===on)return;on=v;stop();tm.forEach(clearTimeout);tm=[];const q=$('quest');q.textContent='';mac.classList.remove('boot','pick');delete mac.dataset.to;
+    if(!v){window.treeHue?.(null);return}
+    if(calm){q.textContent=Q;mac.classList.add('pick');return}
+    fit();mac.classList.add('boot');wake();
+    later(()=>{mac.classList.add('pick');[...Q].forEach((_,i)=>later(()=>q.textContent=Q.slice(0,i+1),i*42));later(doubt,300)},700)};
+  new IntersectionObserver(e=>{seen=e[0].isIntersecting;wake()}).observe(mac);addEventListener('resize',()=>{if(on&&!calm)fit()});
+  const to=v=>{if(v)mac.dataset.to=v;else delete mac.dataset.to;for(const k of['red','blue'])$('cast'+k).classList.toggle('on',v===k);window.treeHue?.(v)};
+  mac.querySelectorAll('.pill').forEach(p=>{const k=p.dataset.c;for(const n of['pointerenter','pointerdown','focus'])p.addEventListener(n,()=>{shown=true;stop()});p.addEventListener('pointerenter',()=>to(k));p.addEventListener('focus',()=>to(k));p.addEventListener('pointerleave',()=>to(null));p.addEventListener('blur',()=>to(null))})}
+// первый экран открывается сразу, остальные снимки тихо догружаются по порядку, пока человек смотрит
+{const more=async()=>{if(navigator.connection?.saveData)return;for(const i of document.querySelectorAll('img[loading=lazy]')){i.loading='eager';try{await i.decode()}catch{}}};
+ const wait=setInterval(()=>{if($('load'))return;clearInterval(wait);setTimeout(more,1200)},300)}
+// контакты: на дереве загораются настоящие огоньки со снимка, камера опускается к человеку
+{const wide=matchMedia("(min-aspect-ratio:21/20)"),TALL=[566,186,9,126,272,9,149,278,9,430,191,9,468,203,9,708,37,8,516,164,8,692,166,8,432,280,8,136,179,8,601,222,8,294,50,8,481,155,8,134,155,8,121,236,8,144,266,8,243,297,8,670,58,8,467,103,8,620,137,8,393,149,8,650,147,8,488,180,8,608,19,8,493,134,8,160,153,8,600,156,8,156,186,8,120,252,8,592,265,8,163,314,8,211,73,8,282,126,8,134,250,8,694,289,8,703,7,8,734,71,8,493,112,8,580,165,8,720,177,8,452,201,8,126,206,8,600,238,8,714,245,8,372,20,8,377,94,8,296,154,8,682,251,8,221,280,8,594,74,8,747,94,8,305,108,8,345,33,7,355,48,7,465,65,7,276,79,7,653,203,7,211,215,7,200,335,7,599,93,7,527,126,7,408,127,7,721,8,7,688,51,7,447,118,7,185,224,7,684,228,7,303,270,7,271,354,7,320,377,7,527,0,7,244,259,7,252,312,7,691,78,7,176,82,7,431,125,7,708,133,7,148,207,7,634,240,7,213,263,7,286,277,7,220,174,7,60,211,7,211,236,7,700,270,7,410,291,7,608,344,7,467,373,7,294,375,7,489,4,7,381,78,7,224,150,7,245,30,7,358,168,7,258,201,7,754,52,7,304,76,7,260,105,7,578,151,7,400,164,7,783,206,7,451,227,7,272,255,7,163,295,7,290,71,7,240,110,7,199,116,7,187,124,7,171,132,7,149,135,7,224,141,7,185,163,7,339,184,7,155,229,7,743,231,7,713,270,7,639,275,7,222,7,7,546,91,7,714,100,7,770,174,7,298,211,7,253,238,7,201,260,7,452,282,7,762,72,6,706,115,6,442,210,6,286,302,6,142,308,6,571,40,6,544,59,6,684,95,6,574,111,6,559,121,6,548,128,6,568,136,6,338,167,6,196,180,6,183,193,6,186,201,6,636,226,6,315,361,6,548,158,6,305,183,6,790,248,6,486,321,6,473,351,6,270,64,6,244,98,6,112,122,6,807,212,6,225,234,6,312,247,6,379,385,6,516,14,6,211,15,6,313,18,6,537,43,6,412,111,6,746,151,6,233,215,6,274,323,6,338,376,6,717,196,6,670,211,6,704,304,6,467,0,6,570,28,6,172,150,6,647,261,6,356,283,6,394,291,6,762,99,6,539,117,6,760,166,6,759,195,6,739,248,6,383,293,6,364,298,6,684,306,6,215,314,6,275,337,6,327,350,6,253,122,6,701,148,6,212,196,6,224,202,6,712,234,6,758,250,6,130,319,6,253,334,6,229,167,6,252,192,6,622,264,6,462,7,6,495,16,6,718,55,6,249,74,6,500,100,6,182,104,6,264,129,6,766,221,6,351,306,6,762,313,6,652,314,6,315,344,6,220,36,5,396,55,5,760,63,5,739,134,5,654,173,5,150,242,5,324,325,5,414,327,5,215,348,5,367,380,5,450,19,5,310,58,5,403,72,5,397,84,5,216,161,5,743,195,5,538,224,5,744,281,5,746,295,5,441,348,5,449,364,5,309,372,5,748,140,5,799,159,5,680,191,5,125,303,5,669,320,5,253,326,5,370,66,5,750,110,5,378,122,5,172,190,5,753,208,5,683,209,5,250,222,5,754,223,5,660,224,5,287,323,5,581,6,5,319,25,5,736,32,5,220,45,5,447,134,5,809,136,5,206,178,5,711,216,5,277,230,5,634,259,5,780,272,5,338,315,5,261,325,5,784,0,5,472,80,5,758,234,5,664,268,5,621,292,5,442,8,5,321,37,5,484,45,5,639,76,5,549,81,5,644,136,5,379,149,5,634,174,5,424,217,5,479,237,5,460,24,5,516,87,5,174,91,5,675,120,5,567,206,5,772,235,5,443,323,5,350,118,5,720,118,5,732,145,5,563,274,5,419,316,5,471,28,5,275,56,5,254,58,5,591,104,5,675,178,5,621,236,5,277,238,5,462,337,5,709,19,5,524,22,5,418,65,5,248,145,5,720,163,5,699,240,5,763,284,5,362,330,5,277,5,4,650,65,4,745,78,4,377,110,4,685,130,4,470,272,4,188,308,4,787,311,4,474,321,4,171,109,4,347,295,4,113,302,4,528,62,4,369,136,4,812,166,4,701,178,4,420,242,4,658,285,4,338,294,4],WIDE=[700,8,9,762,24,9,739,48,9,506,56,9,693,68,9,790,83,9,616,106,9,632,114,9,712,136,9,634,138,9,502,139,9,731,145,9,701,157,9,572,159,9,627,162,9,758,165,9,689,167,9,649,170,9,777,175,9,632,189,9,681,191,9,597,203,9,621,215,9,705,228,9,327,279,9,464,292,9,521,310,9,589,328,9,468,329,9,513,330,9,485,342,9,442,348,9,424,357,9,543,51,9,537,35,9,611,212,9,697,89,9,512,169,9,439,338,9,497,301,9,456,85,9,735,307,9,736,206,9,612,65,9,780,59,9,580,134,9,413,233,9,413,288,9,496,88,9,654,128,9,555,294,9,408,320,9,460,375,9,408,201,9,756,232,9,560,100,9,627,367,9,604,322,9,573,330,9,594,131,9,553,19,9,786,307,8,515,119,8,519,407,8,604,124,8,754,68,8,750,39,8,767,128,8,491,222,8,664,89,8,511,348,8,465,194,8,429,296,8,561,83,8,687,153,8,792,37,8,487,117,8,475,36,8,638,190,8,434,340,8,724,375,8,475,124,8,400,240,8,400,281,8,531,377,8,516,231,8,817,203,8,467,168,8,535,409,8,678,33,8,459,12,8,807,169,8,667,130,8,540,384,8,632,360,8,682,109,8,793,232,8,616,329,8,551,181,8,662,55,8,765,108,8,462,239,8,513,84,8,467,158,8,577,175,8,540,200,8,797,59,8,552,341,8,761,346,8,504,79,8,674,121,8,507,233,8,657,37,8,680,137,8,676,19,8,542,356,8,752,312,8,723,326,7,669,161,7,726,231,7,492,72,7,769,91,7,547,409,7,611,241,7,642,6,7,422,314,7,768,338,7,608,1,7,534,397,7,750,87,7,705,245,7,410,307,7,605,223,7,791,145,7,832,209,7,538,181,7,661,117,7,752,385,7,692,155,7,775,195,7,519,200,7,422,207,7,746,284,7,492,290,7,457,414,7,801,193,7,450,132,7,721,297,7,726,246,7,474,12,7,661,9,7,747,214,7,483,135,7,478,110,7,454,310,7,444,183,7,801,161,7,476,238,7,443,141,7,469,224,7,486,212,7,835,286,7,799,88,7,790,349,7,434,97,7,516,20,7,766,285,7,429,225,7,436,146,7,471,186,7,778,342,7,582,117,7,807,221,7,491,144,7,763,144,7,592,0,7,776,249,7,796,49,7,553,283,7,680,124,7,839,337,7,810,316,7,529,405,6,629,10,6,776,352,6,756,257,6,792,134,6,821,293,6,570,57,6,792,119,6,453,21,6,596,4,6,561,362,6,462,219,6,410,215,6,799,223,6,791,193,6,774,238,6,786,128,6,769,42,6,479,84,6,562,334,6,798,208,6,636,101,6,772,217,6,482,276,6,792,100,6,830,183,6,666,78,6,847,332,6,799,369,6,553,383,6,504,281,6,816,341,6,641,438,6,825,152,6,554,70,6,539,324,6,823,249,6,602,15,6,729,368,6,741,229,6,755,211,6,803,235,6,811,236,6,804,278,6,407,247,6,407,274,6,762,301,6,830,126,6,516,63,6,644,296,6,815,285,6,691,332,6,536,272,6,803,107,6,463,179,6,727,134,6,573,417,6,499,371,6,487,245,6,490,411,6,520,28,6,435,170,6,780,16,6,746,115,5,762,4,5,522,41,5,459,45,5,646,86,5,563,159,5,550,417,5,647,15,5,735,173,5,774,110,5,614,355,5,561,131,5,608,21,5,787,324,5,693,101,5,752,192,5,439,119,5,617,81,5,515,380,5,482,161,5,624,41,5,722,175,5,475,384,5,571,88,5,489,20,5,496,362,5,803,252,5,721,69,5,797,125,5,451,202,5,494,8,5,791,252,5,784,332,5,575,75,5,801,351,5,495,63,5,665,234,5,501,393,5,681,3,5,783,140,5,326,242,5,786,95,5,407,223,5,595,358,5,787,66,5,588,357,5,728,56,5,467,383,5,419,155,5,735,367,5,682,213,5,615,24,5,636,322,5,833,159,5,765,176,5,618,394,5,481,66,5,407,298,5,775,159,5,605,141,5,458,199,5,460,54,5,583,67,5,544,127,5,429,175,5,581,150,5,778,121,5,472,90,5,657,24,5,556,146,5,560,117,5,479,286,5,472,259,5,671,69,5,766,245,5];let L,N,at;const box=$('end'),tree=$('tree'),cv=$('fire'),c=cv.getContext('2d'),s={on:0,down:0,lit:0,v:0,lid:0},ph=[],hot=new Float32Array(340);let w,h,W,H,d,flare=0,flareTo=0,mx=-1e4,my=-1e4,x=0,y=0,seen=0;
+  // порядок: от ствола к краям кроны
+  for(let i=0;i<340;i++)ph.push(i*2.399%6.283);
+  const pick=()=>{const v=wide.matches,[X,Y,a,b]=v?[655,420,300,400]:[500,400,470,420];L=v?WIDE:TALL;N=L.length/3;at=[];for(let i=0;i<N;i++)at.push(Math.min(1,Math.hypot((L[i*3]-X)/a,(L[i*3+1]-Y)/b))*.86+(i*.618%1)*.14)};
+  const glow=(a,b,e)=>{const o=document.createElement('canvas');o.width=o.height=64;const g=o.getContext('2d'),r=g.createRadialGradient(32,32,0,32,32,32);r.addColorStop(0,'rgba(255,255,255,1)');r.addColorStop(.1,`rgba(${a},.95)`);r.addColorStop(.24,`rgba(${b},.42)`);r.addColorStop(.55,`rgba(${e},.1)`);r.addColorStop(1,`rgba(${e},0)`);g.fillStyle=r;g.fillRect(0,0,64,64);return o};
+  const dot=glow('236,255,252','150,232,222','80,180,170'),dots={red:glow('255,90,90','255,20,36','255,0,20'),blue:glow('110,180,255','30,110,255','0,70,255')};let hue=null,mix=0;
+  window.treeHue=v=>{if(v)hue=v;flareTo=v?1:0;mixTo=v?1:0};let mixTo=0;
+  const size=()=>{w=box.clientWidth;h=box.clientHeight;d=1;cv.width=w*d;cv.height=h*d;pick();const v=wide.matches,k=v?2290/3009:2576/1932;W=Math.max(w,v?h*1.13/k:h*(phone.matches?1.08:1.02));H=W*k;tree.style.width=W+'px';tree.style.height=H+'px';put()};
+  // ноутбук открывается сам, как только камера доехала до стола
+  let up=false;const lid=v=>{if(v===up||calm)return;up=v;gsap.to(s,{lid:v?1:0,duration:v?1.5:.6,ease:v?'power2.inOut':'power2.in',overwrite:'auto',onUpdate:place})};
+  window.deskCheck=()=>put();
+  const place=()=>{$('lid').style.transform=`rotateX(${-104.5*(1-s.lid)}deg)`;window.macPower?.(s.lid>.72)};
+  const put=()=>{const m=phone.matches,cl=(v,a,b)=>Math.max(a,Math.min(b,v));let y1=cl(H*.592-h*(m?.47:.45),0,H-h),y0=m?0:Math.min(H*.015,y1),x0=cl(W*.46-w/2,0,W-w),x1=cl(W*.592-w*(m?.5:.592),0,W-w);if(wide.matches){y1=H-h;y0=0;x0=cl(W*.64-w*.6,0,W-w);x1=cl(W*.69-w*.66,0,W-w)}
+    x=-(x0+(x1-x0)*s.down);y=-(y0+(y1-y0)*s.down);{const q=devicePixelRatio||1;x=Math.round(x*q)/q;y=Math.round(y*q)/q}tree.style.transform=`translate3d(${x}px,${y}px,0)`;{const M=$('mac'),a=wide.matches,mw=a?Math.min(W*.325,h*.68):Math.min(w*.9,h*(w>=560?.5:.44)),mx0=a?x+W*.35-mw/2:(w-mw)/2,my0=a?y+H*.962-mw*2/3:y+(y1+h)-mw*2/3-14;{const u=!a&&s.down>.8,R=$('rise');if(u&&!R.classList.contains('under')){const q=document.querySelector('.bar .night').getBoundingClientRect(),z=document.querySelector('.bar button:last-of-type').getBoundingClientRect();R.style.setProperty('--rt',q.top+'px');R.style.setProperty('--rs',q.width+'px');R.style.setProperty('--rr',innerWidth-q.left+(z.left-q.right)+'px')}R.classList.toggle('under',u)};M.style.width=mw+'px';M.style.transform=`translate3d(${mx0}px,${my0}px,0)`;if(!window.riding)lid(s.down>(up?.8:.985));place()}$('lit').style.opacity=s.lit;$('scene').style.setProperty('--v',s.v);};
+  const draw=t=>{if(!seen)return;flare+=(flareTo-flare)*.07;mix+=(mixTo-mix)*.09;c.setTransform(d,0,0,d,0,0);c.clearRect(0,0,w,h);const z=W/1440*(wide.matches?.72:1),A=$('ask'),ay=A.offsetTop+(gsap.getProperty(A,'y')||0),ah=A.offsetHeight,aw=w*(phone.matches?.84:.79);
+    for(let i=0;i<N;i++){const X=L[i*3]/1e3*W+x,Y=L[i*3+1]/1e3*H+y;if(Y<-60||Y>h+60||X<-60||X>w+60)continue;
+      const k=Math.max(0,Math.min(1,(s.on*1.12-at[i])/.09));if(k<=0)continue;
+      const near=Math.max(0,1-Math.hypot(X-mx,Y-my)/190),goal=near*near;hot[i]+=(goal-hot[i])*(goal>hot[i]?.2:.035);
+      const pop=k<1?Math.sin(k*3.14)*.8:0,tw=calm?.8:.72+.28*Math.sin(t*(.9+(i%7)*.16)+ph[i]),r=(13+L[i*3+2]*1.5)*z*(1+pop+hot[i]*1.1+flare*.8);
+      c.globalAlpha=Math.min(1,k*tw*(1-.45*s.lit)+hot[i]*.7+flare*.5)*(X<aw&&Y>ay-r*.5&&Y<ay+ah+r*.5?.22:1);c.drawImage(dot,X-r,Y-r,r*2,r*2);if(hue&&mix>.01){const q=r*1.5;c.globalAlpha=Math.min(1,mix*k*(.75+.25*tw));c.drawImage(dots[hue],X-q,Y-q,q*2,q*2)}}};
+  size();addEventListener('resize',size);
+  if(matchMedia('(hover:hover)').matches){box.addEventListener('pointermove',e=>{const r=box.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top});box.addEventListener('pointerleave',()=>{mx=my=-1e4})}
+  window.treeFlare=v=>{flareTo=v};
+  new IntersectionObserver(e=>{seen=e[0].isIntersecting}).observe(box);
+  if(calm){Object.assign(s,{on:1,down:1,lit:1,v:1,lid:1});put();const o=()=>{seen=1;draw(0)};o();addEventListener('resize',o);$('rise').onclick=()=>scrollTo(0,0)}
+  else{gsap.ticker.add(draw);
+    gsap.timeline({defaults:{ease:'none'},scrollTrigger:{trigger:'.contact',start:'top 45%',end:'bottom bottom',scrub:.5}})
+      .to(s,{on:1,duration:1.15,onUpdate:put},0).to(s,{lit:1,duration:.95,ease:'sine.inOut'},.5)
+      .to(s,{down:1,duration:1.35,ease:'sine.inOut',onUpdate:put},1.05).to(s,{v:1,duration:.7,onUpdate:put},1.6)
+      .fromTo('#ask',{y:()=>innerHeight*.26},{y:0,duration:1.1,ease:'sine.inOut'},1.05)
+      .to({},{duration:.2})}
+}
+// услуги: одно фото раскалывается на четыре карточки, они переворачиваются и тянутся за мышкой
+{const quad=$('quad'),cs=[...quad.children],wide=!matchMedia(window.ROW).matches;
+  if(calm)$('services').classList.add('still');
+  else if(wide){
+    const ins=cs.map(c=>c.querySelector('.in')),R=26;
+    cs.forEach((c,i)=>{const f=c.querySelector('.fr');gsap.set(f,{borderRadius:i===0?`${R}px 0 0 ${R}px`:i===3?`0 ${R}px ${R}px 0`:'0px'})});
+    const glass=window.glassFx?.({box:$('table'),canvas:$('glass'),cards:cs.map(c=>c.querySelector('.bk'))})||{show:0};if('show' in glass&&window.glassFx&&$('glass').width)$('services').classList.toggle('liquid',!!$('glass').getContext('webgl'));
+    gsap.timeline({defaults:{ease:'none'},scrollTrigger:{trigger:'#services',start:'top 75%',end:'top top',scrub:.5}})
+      .fromTo(quad,{scale:.8},{scale:1,duration:.8,ease:'power2.out'},0)
+      .fromTo('.fr span',{letterSpacing:'-.06em'},{letterSpacing:'-.045em',duration:.8},0);
+    const flip=gsap.timeline({paused:true,defaults:{ease:'none'}})
+      .fromTo(quad,{gap:'0px'},{gap:'18px',duration:.45,ease:'power2.inOut'},0)
+      .to('.fr',{borderRadius:R+'px',duration:.4},0)
+      .to(cs,{rotation:i=>[-5,3,-3,5][i],y:i=>[26,-22,18,-26][i],duration:.45,ease:'power2.inOut'},.1)
+      .to(ins,{rotationY:180,duration:.8,stagger:.12,ease:'power2.inOut'},.32)
+      .to(cs,{rotation:0,y:0,duration:.6,stagger:.12,ease:'power2.inOut'},.72)
+      .fromTo(glass,{show:0},{show:1,duration:1.05,ease:'sine.inOut'},.3);
+    // ведёт прокрутка; после двух третей пути карточки доворачиваются сами; назад снова ведёт прокрутка
+    let own=false,goal=-1;ScrollTrigger.create({trigger:'#services',start:'top top',end:()=>'+='+innerHeight*.95,onUpdate:s=>{const p=s.progress;own=own?p>.52:p>.68;const g=own?1:p/.68*.74;if(g===goal)return;goal=g;gsap.to(flip,{progress:g,duration:own?.85:.5,ease:own?'power2.out':'power3.out',overwrite:true})}});
+    // весь ряд живёт в одном цикле: у каждой карточки есть цель, и она плавно к ней едет, поэтому ничего не обрывается
+    const st=cs.map((c,i)=>{const b=c.querySelector('.bk'),im=b.querySelector('img'),p=im.parentElement;return{b,im,p,pan:p.classList.contains('side-pan'),fl:c.querySelector('.fl'),i,x:0,y:0,rx:0,ry:0,pos:0,vel:0}});
+    const m={x:0,y:0,in:false};let key=-1,amp=0;
+    addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){m.x=e.clientX;m.y=e.clientY;m.in=true}},{passive:true});
+    document.documentElement.addEventListener('pointerleave',()=>m.in=false);
+    st.forEach(o=>{o.b.draggable=o.im.draggable=false;gsap.set(o.b,{rotationY:180});o.b.addEventListener('focus',()=>{if(o.b.matches(':focus-visible'))key=o.i});o.b.addEventListener('blur',()=>{if(key===o.i)key=-1})});
+    let near=false;new IntersectionObserver(([e])=>near=e.isIntersecting).observe(quad);
+    gsap.ticker.add((time,ms)=>{if(!near)return;const dt=Math.min(ms,50)/1000,free=flip.progress()>.4,r=quad.getBoundingClientRect(),w=r.width/4,on=free&&m.in&&m.y>r.top-34&&m.y<r.bottom+10&&m.x>r.left&&m.x<r.right,k=1-Math.exp(-dt*7),v=(m.y-r.top)/r.height-.5;
+      amp+=((free?1:0)-amp)*(1-Math.exp(-dt*2.5));
+      const hot=on?Math.min(3,Math.floor((m.x-r.left)/w)):free?key:-1;
+      st.forEach(o=>{const live=Math.min(1,Math.max(0,(gsap.getProperty(ins[o.i],'rotationY')/180-.7)/.3)),d=(m.x-r.left)/w-o.i-.5,n=Math.max(-.5,Math.min(.5,d)),l=(on?Math.exp(-d*d*1.5):hot===o.i?1:0)*live,far=Math.max(0,Math.abs(d)-.5),hit=on?Math.exp(-far*far*30)*live:0;
+        o.y+=(-30*l-o.y)*k;o.x+=((on?Math.sign(d)*9*(1-Math.exp(-far*4))*Math.exp(-far):0)-o.x)*k;o.ry+=(n*22*hit-o.ry)*k;o.rx+=(v*14*hit-o.rx)*k;
+        gsap.set(o.b,{x:o.x,y:o.y,rotationY:180+o.ry,rotationX:o.rx});gsap.set(o.fl,{y:Math.sin(time*1.05-o.i*1.5)*5.5*amp});
+        // сайт внутри едет с ровной скоростью и мягко разворачивается обратно
+        const max=Math.max(0,o.pan?o.im.offsetWidth-o.p.clientWidth:o.im.offsetHeight-o.p.clientHeight),want=hot===o.i&&live>.5?Math.min(130,(max-o.pos)*2.2):-Math.min(520,o.pos*2.6);
+        o.vel+=(want-o.vel)*(1-Math.exp(-dt*6));o.pos=Math.max(0,Math.min(max,o.pos+o.vel*dt));gsap.set(o.im,{[o.pan?'x':'y']:-o.pos})})});
+  }
+  // на телефоне: шары плывут за пальцем с разной скоростью, вода стекает с карточки, когда до неё долистали
+  if(!calm&&!wide){const orbs=[...$('orbs').children],k=orbs.map(o=>+o.style.getPropertyValue('--p')),max=()=>Math.max(1,quad.scrollWidth-quad.clientWidth);let raf=0;
+    const swim=()=>{raf=0;const b=$('table').getBoundingClientRect(),v=(b.top+b.height/2-innerHeight/2)/innerHeight;if(Math.abs(v)>1.3)return;orbs.forEach((o,i)=>{o.style.transform=`translate3d(${-quad.scrollLeft*k[i]*1.5}px,${v*k[i]*260}px,0)`})},ask=()=>{raf||=requestAnimationFrame(swim)};
+    quad.addEventListener('scroll',ask,{passive:true});addEventListener('scroll',ask,{passive:true});swim();
+    // то же жидкое стекло, что и на компьютере; не вышло, остаётся простое
+    const glass=window.glassFx?.({box:$('table'),canvas:$('glass'),cards:cs.map(c=>c.querySelector('.bk')),tall:true});$('services').classList.toggle('liquid',!!glass);
+    const fl=cs.map(c=>c.querySelector('.fl'));gsap.set(fl,{x:i=>innerWidth*(.35+i*.12)});
+    new IntersectionObserver(([e],o)=>{if(!e.isIntersecting)return;o.disconnect();gsap.to(fl,{x:0,duration:1.2,stagger:.08,ease:'power3.out'});if(glass)gsap.to(glass,{show:1,duration:1.4,ease:'sine.out'})},{threshold:.15}).observe($('table'));
+    // карточки листаются сами раз в 4,5 секунды; тронул пальцем, подождут
+    let next=0,seen=false,held=false;const wait=ms=>{next=performance.now()+ms},step=()=>cs[1].offsetLeft-cs[0].offsetLeft;
+    new IntersectionObserver(([e])=>{seen=e.isIntersecting;wait(4500)},{threshold:.6}).observe(quad);
+    for(const n of['touchstart','mousedown'])quad.addEventListener(n,()=>{held=true},{passive:true});for(const n of['touchend','touchcancel','mouseup'])addEventListener(n,()=>{if(held){held=false;wait(7000)}},{passive:true});quad.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)>Math.abs(e.deltaY))wait(7000)},{passive:true});quad.addEventListener('focusin',()=>wait(12000));
+    setInterval(()=>{if(!seen||held||window.riding||document.hidden||performance.now()<next)return;wait(4500);const i=Math.round(quad.scrollLeft/step()),end=quad.scrollLeft>=max()-4;quad.scrollTo({left:end?0:(i+1)*step(),behavior:'smooth'})},250)}
+  // на телефоне сайт листается в той карточке, что по центру
+  if(!calm&&!wide)cs.forEach(c=>{const im=c.querySelector('img'),p=im.parentElement,h=p.classList.contains('side-pan');new IntersectionObserver(([e])=>{const o=Math.min(460,h?im.offsetWidth-p.clientWidth:im.offsetHeight-p.clientHeight);gsap.to(im,{[h?'x':'y']:e.isIntersecting?-o:0,duration:e.isIntersecting?Math.max(2.2,o/130):.9,ease:'sine.inOut',overwrite:true})},{root:quad,threshold:.8}).observe(c)});
+}
+// работы: на компьютере превью плывёт за мышкой, на телефоне меняется под пальцем
+{const list=$('list'),view=$('view'),rows=[...list.querySelectorAll('.row')],win=[...view.children],cap=$('jobcap'),mouse=matchMedia('(hover:hover) and (min-width:1101px),(hover:hover) and (min-width:561px) and (orientation:landscape)').matches;
+  let now=-1,z=1;
+  const over=i=>Math.max(0,win[i].firstElementChild.offsetHeight-view.clientHeight);
+  const show=i=>{if(i===now)return;const up=i>now;now=i;
+    rows.forEach((r,n)=>r.classList.toggle('now',n===i));if(i<0)return;
+    win[i].style.zIndex=++z;
+    gsap.fromTo(win[i],{clipPath:up?'inset(100% 0% 0% 0%)':'inset(0% 0% 100% 0%)'},{clipPath:'inset(0% 0% 0% 0%)',duration:calm?0:.55,ease:'power3.inOut',overwrite:true});
+    if(mouse){const im=win[i].firstElementChild;gsap.killTweensOf(im);gsap.set(im,{y:0});if(!calm&&over(i))gsap.to(im,{y:-over(i),duration:over(i)/110,delay:.7,ease:'none',repeat:-1,yoyo:true,repeatDelay:.8})}
+    else{cap.firstElementChild.textContent=rows[i].querySelector('span').textContent;const b=cap.lastElementChild;b.hidden=!rows[i].href;if(rows[i].href){b.href=rows[i].href;b.setAttribute('aria-label','Открыть сайт '+rows[i].firstElementChild.textContent)}}};
+  if(mouse){
+    let on=false,mx=0,my=0,px=0,rest;
+    const d=calm?0:.55,X=gsap.quickTo(view,'x',{duration:d,ease:'power3.out'}),Y=gsap.quickTo(view,'y',{duration:d,ease:'power3.out'}),R=gsap.quickTo(view,'rotation',{duration:.5,ease:'power3.out'});
+    const spot=(x,y,i)=>{const w=view.offsetWidth,h=view.offsetHeight,b=rows[i].firstElementChild;/* правее названия, чтобы его не накрывать */return[Math.min(innerWidth-w-24,Math.max(b.offsetLeft+b.offsetWidth+parseFloat(getComputedStyle(b).fontSize)*.3+28,x-w*.3)),Math.min(innerHeight-h-20,Math.max(20,y-h/2))]};
+    const move=(x,y,i)=>{const[a,b]=spot(x,y,i);if(!on)gsap.set(view,{x:a,y:b});X(a,on?undefined:a);Y(b,on?undefined:b)};
+    const enter=(i,x,y)=>{move(x,y,i);show(i);if(!on){on=true;list.classList.add('on');gsap.to(view,{autoAlpha:1,scale:1,duration:calm?0:.4,ease:'power3.out',overwrite:'auto',startAt:{scale:.8}})}};
+    const leave=()=>{if(!on)return;on=false;list.classList.remove('on');show(-1);gsap.to(view,{autoAlpha:0,scale:.85,duration:calm?0:.25,overwrite:'auto'})};
+    addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;const r=e.target.closest?.('#list .row');if(!r)return leave();enter(rows.indexOf(r),mx,my);
+      if(!calm){R(Math.max(-7,Math.min(7,(mx-px)*.35)));px=mx;clearTimeout(rest);rest=setTimeout(()=>R(0),90)}});
+    addEventListener('scroll',()=>{if(!on)return;const r=document.elementFromPoint(mx,my)?.closest('#list .row');r?enter(rows.indexOf(r),mx,my):leave()},{passive:true});
+    document.documentElement.addEventListener('pointerleave',leave);
+    rows.forEach((r,i)=>{r.addEventListener('focus',()=>{if(!r.matches(':focus-visible'))return;const b=r.getBoundingClientRect();enter(i,innerWidth*.55,b.top+b.height/2)});r.addEventListener('blur',leave)});
+  }else{
+    // телефон: карусель по кругу. Одна работа выпуклая впереди, две по бокам сзади
+    const n=win.length,[txt,btn]=cap.children,nm=document.createElement('b');cap.prepend(nm);
+    win.forEach(w=>{const im=w.firstElementChild,o=document.createElement('span');o.className='shot';w.prepend(o);o.append(im);if(im.getAttribute('width')/im.getAttribute('height')>1.3)w.classList.add('pan')});
+    let pos=0,cur=-1,near=false,next=0,drag=null,moved=0,tw=null;const st={p:0},wrap=d=>((d%n)+n+n/2)%n-n/2,wait=ms=>{next=performance.now()+ms};
+    const play=()=>win.forEach((w,i)=>{const im=w.querySelector('img');gsap.killTweensOf(im);const ax=w.classList.contains('pan')?'x':'y',o=Math.max(0,ax==='x'?im.offsetWidth-w.clientWidth:im.offsetHeight-w.clientHeight);
+      if(i===cur&&near&&!calm)gsap.to(im,{[ax]:-Math.min(o,420),duration:Math.max(2.6,Math.min(o,420)/90),delay:.7,ease:'sine.inOut',force3D:false});else gsap.to(im,{x:0,y:0,duration:.6,overwrite:true,force3D:false})});
+    const say=i=>{nm.textContent=rows[i].firstElementChild.textContent;txt.textContent=rows[i].querySelector('span').textContent;btn.hidden=!rows[i].href;if(rows[i].href){btn.href=rows[i].href;btn.setAttribute('aria-label','Открыть сайт '+nm.textContent)}else btn.removeAttribute('href')};
+    const draw=()=>{const W=win[0].offsetWidth;win.forEach((w,i)=>{const d=wrap(i-st.p),a=Math.abs(d),s=Math.sign(d),k=Math.min(1,a),e=Math.max(0,a-1);
+        w.style.transform=`translate3d(${s*(k*.64+e*.3)*W}px,0,${-k*330-e*160}px) rotateY(${-s*k*38}deg)`;w.style.setProperty('--dim',(k*.46+e*.45).toFixed(3));w.classList.toggle('aside',a>.5);w.style.opacity=a>1.5?Math.max(0,(2.1-a)/.6):1;w.style.zIndex=Math.round(100-a*20);w.style.visibility=a>2.1?'hidden':'visible'});
+      const c=((Math.round(st.p)%n)+n)%n;if(c!==cur){const first=cur<0;cur=c;if(first||calm)say(c);else gsap.timeline().to(cap,{opacity:0,y:8,duration:.16,overwrite:true,onComplete:()=>say(cur)}).to(cap,{opacity:1,y:0,duration:.32,ease:'power2.out'});play()}};
+    const go=p=>{pos=p;tw?.kill();tw=gsap.to(st,{p,duration:calm?0:.85,ease:'power3.out',onUpdate:draw,onComplete:draw})};
+    document.querySelectorAll('.night').forEach(b=>b.addEventListener('click',()=>wait(4200)));
+    view.addEventListener('pointerdown',e=>{if(e.button)return;tw?.kill();drag={x:e.clientX,p:st.p,t:performance.now(),id:e.pointerId};moved=0});
+    addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id)return;const dx=e.clientX-drag.x;moved=Math.max(moved,Math.abs(dx));if(moved<5)return;st.p=drag.p-dx/(win[0].offsetWidth*.8);draw()},{passive:true});
+    const drop=e=>{if(!drag||e.pointerId!==drag.id)return;const dx=e.clientX-drag.x,fast=Math.abs(dx)/(performance.now()-drag.t)>.35,from=Math.round(drag.p);drag=null;wait(7000);
+      go(e.type==='pointerup'&&moved>=5?(Math.abs(dx)>70||Math.abs(dx)>34&&fast?from-Math.sign(dx):Math.round(st.p)):Math.round(st.p))};
+    addEventListener('pointerup',drop);addEventListener('pointercancel',drop);
+    view.addEventListener('click',e=>{if(moved>8)return;const i=win.findIndex(w=>w.contains(e.target));if(i<0)return;const d=wrap(i-Math.round(st.p));if(Math.abs(d)>=.5)go(Math.round(st.p)+Math.sign(d));else if(!btn.hidden)btn.click()});
+    new IntersectionObserver(([e])=>{near=e.isIntersecting;wait(4000);play();
+      if(near&&!calm&&!window.nudged&&!window.riding&&!drag){window.nudged=true;wait(5200);const p=Math.round(st.p);tw?.kill();tw=gsap.timeline({onUpdate:draw,delay:.55}).to(st,{p:p+.34,duration:.6,ease:'power2.inOut'}).to(st,{p,duration:.95,ease:'back.out(1.7)'})}},{threshold:.5}).observe(view);
+    if(!calm)setInterval(()=>{if(near&&!drag&&!window.riding&&!document.hidden&&performance.now()>next&&!cap.contains(document.activeElement)){wait(4200);go(Math.round(st.p)+1)}},250);
+    addEventListener('resize',draw);win.forEach(w=>w.querySelector('img').addEventListener('load',()=>{if(w===win[cur])play()}));draw();
+  }
+}
+// меню
+let opened=false;const links=[...$('sheet').querySelectorAll('li a')];
+const here=()=>{let k=0;links.forEach((a,i)=>{if(document.querySelector(a.getAttribute('href')).getBoundingClientRect().top<innerHeight*.5)k=i});return k};
+let openY=0,rt;const sheet=v=>{if(v===opened)return;opened=v;openY=scrollY;const s=$('sheet');s.inert=!v;s.classList.toggle('on',v);clearTimeout(rt);s.classList.remove('ready');if(v)rt=setTimeout(()=>s.classList.add('ready'),800);$('menu').setAttribute('aria-expanded',v);$('menu').setAttribute('aria-label',v?'Закрыть меню':'Меню');
+  if(v){const k=here();links.forEach((a,i)=>i===k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}};
+$('menu').addEventListener('click',()=>sheet(!opened));
+addEventListener('pointerdown',e=>{if(opened&&!e.target.closest('#fold'))sheet(false)});
+addEventListener('scroll',()=>{if(opened&&Math.abs(scrollY-openY)>90)sheet(false)},{passive:true});
+// ссылка сразу показывает раздел: короткая смена кадра вместо пролистывания всего сайта
+links.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();if(window.riding)return;const id=a.getAttribute('href').slice(1);sheet(false);$('menu').focus({preventScroll:true});window.ride?ride(id):scrollTo(0,spot(id))}));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&opened){sheet(false);$('menu').focus()}});
+document.querySelectorAll('.nav div a:not(.free)').forEach(a=>{const w=a.textContent,b=document.createElement('span');b.className='ch';b.setAttribute('aria-hidden','true');[...w].forEach((c,i)=>{const s=document.createElement('span');s.textContent=s.dataset.c=c;s.style.setProperty('--i',i);b.append(s)});a.setAttribute('aria-label',w);a.replaceChildren(b)});
+// ночной режим: темнота расходится кругом от кнопки
+const theme=(v)=>{document.documentElement.dataset.theme=v?'night':'day';window.drawMask?.();document.querySelectorAll('.night').forEach(b=>b.setAttribute('aria-pressed',v));try{localStorage.setItem('theme',v?'night':'day')}catch(e){}};
+try{if(localStorage.getItem('theme')==='night')theme(true)}catch(e){}
+document.querySelectorAll('.night').forEach(b=>b.addEventListener('click',()=>{
+  const v=document.documentElement.dataset.theme!=='night',r=b.getBoundingClientRect(),x=r.x+r.width/2,y=r.y+r.height/2;
+  // снимок экрана срезает скругления у карусели, поэтому рядом с ней цвета просто перетекают вживую
+  const c=$('view').getBoundingClientRect(),R=document.documentElement;
+  if(!calm&&phone.matches&&c.bottom>0&&c.top<innerHeight){R.classList.add('melt');R.offsetWidth;theme(v);clearTimeout(window.meltT);window.meltT=setTimeout(()=>{R.classList.remove('melt');window.drawMask?.()},560);return}
+  if(calm||!document.startViewTransition)return theme(v);
+  document.startViewTransition(()=>theme(v)).ready.then(()=>document.documentElement.animate({clipPath:[`circle(0 at ${x}px ${y}px)`,`circle(${Math.hypot(innerWidth,innerHeight)}px at ${x}px ${y}px)`]},{duration:750,easing:'cubic-bezier(.6,0,.2,1)',pseudoElement:'::view-transition-new(root)'})).catch(()=>{});
+}));
+// заставка считает настоящую загрузку картинок и шрифта
+{const box=$('load'),need=[$('plate').decode(),$('photo').decode(),document.fonts.ready];
+ if(calm)box.remove();else{
+  let ok=0,shown=0;need.forEach(q=>Promise.resolve(q).catch(()=>{}).finally(()=>ok++));
+  const t0=performance.now();document.documentElement.style.overflow='hidden';
+  const step=()=>{const late=performance.now()-t0>6000,goal=late?100:12+88*ok/need.length*Math.min(1,(performance.now()-t0)/1100);shown+=Math.max(.35,(goal-shown)*.1);shown=Math.min(shown,goal);$('num').textContent=Math.round(shown);
+   if(shown<99.5)return requestAnimationFrame(step);
+   $('num').textContent=100;document.documentElement.style.overflow='';
+   const c={r:150};gsap.to(c,{r:0,duration:1.15,ease:'expo.inOut',delay:.12,onUpdate:()=>{box.style.clipPath=`circle(${c.r}% at ${p.x}px ${p.y}px)`},onComplete:()=>box.remove()});setTimeout(()=>enterHero(),520);setTimeout(enterText,700)};
+  step()}}
+let last=0;addEventListener('scroll',()=>{const y=scrollY;if(Math.abs(y-last)>6){const far=y>$('stage').offsetHeight*.4;$('nav').classList.toggle('away',far);$('fold').classList.toggle('on',far);$('rise').classList.toggle('on',!window.riding&&$('about').getBoundingClientRect().top<innerHeight*.55);last=y}},{passive:true});
+if(!calm)waterFx({stage:$('stage'),canvas:$('water'),plate:$('plate')});
+addEventListener('load',()=>{p=place();ScrollTrigger.refresh()});
+}
+</script>
+</body>
+</html>
